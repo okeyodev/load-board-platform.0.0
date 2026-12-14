@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Load Marketplace — LoadBoard Operations</title>
+  <meta name="description" content="Kanban and table views across load stages.">
+  <link rel="stylesheet" href="../css/reset.css">
+  <link rel="stylesheet" href="../css/variables.css">
+  <link rel="stylesheet" href="../css/typography.css">
+  <link rel="stylesheet" href="../css/global.css">
+  <link rel="stylesheet" href="../css/components.css">
+  <link rel="stylesheet" href="../css/operations.css">
+</head>
+
+<body data-app="operations"><a class="skip-link" href="#main">Skip to content</a>
+  <div class="app-shell">
+    <header class="app-shell__header" id="app-header"></header>
+    <aside class="app-shell__sidebar" id="app-sidebar" aria-label="operations navigation"></aside>
+    <main class="app-shell__main" id="main">
+      <div class="page-head">
+        <div>
+          <nav class="breadcrumb" aria-label="Breadcrumb"><a href="../index.html">Home</a> / <span>Operations</span> /
+            <span aria-current="page">Load Marketplace</span></nav>
+          <h1>Load Marketplace</h1>
+          <p>Kanban and table views across load stages.</p>
+        </div>
+        <div><button class="btn btn--primary">Review Load</button></div>
+      </div>
+      <div class="notice" role="status"><strong>Foundation shell — Prompt 01.</strong> This page structure, navigation
+        and layout are ready. Full load marketplace functionality will be built in a later prompt. No data here is
+        production data.</div>
+      <div class="card" style="margin-top:16px">
+        <h2>What belongs here</h2>
+        <p class="muted">Defined by the FRS, Business Rules and Screen Inventory for Load Marketplace. See
+          <code>docs/</code> for the contract.</p>
+        <div class="table-wrap" style="margin-top:16px">
+          <table class="data">
+            <thead>
+              <tr>
+                <th>Reference</th>
+                <th>Route</th>
+                <th>Status</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>—</td>
+                <td>—</td>
+                <td><span class="badge badge--neutral">Foundation</span></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </main>
+  </div>
+  <script
+    type="module">import { initOperationsPortal } from "../js/operations/portal.js"; initOperationsPortal();</script>
+</body>
+
+</html>

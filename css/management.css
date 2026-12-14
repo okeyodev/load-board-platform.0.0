@@ -1,0 +1,463 @@
+/* management.css — Management: analytical command centre. */
+body[data-app="management"] {
+  --app-accent: var(--app-management-accent)
+}
+
+.chart-placeholder {
+  height: 220px;
+  border: 1px dashed var(--color-border);
+  border-radius: var(--radius-md);
+  display: grid;
+  place-items: center;
+  color: var(--color-text-muted);
+  background: var(--color-surface-2);
+  font-size: var(--font-size-sm)
+}
+
+.management-dashboard-stats {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 16px;
+  margin-top: 16px
+}
+
+.management-dashboard-stats .card {
+  display: grid;
+  gap: 8px
+}
+
+.management-dashboard-stats strong {
+  font-size: var(--font-size-xl)
+}
+
+.management-dashboard-history {
+  margin-top: 16px
+}
+
+.management-dashboard-history__head {
+  margin-bottom: 16px
+}
+
+.management-dashboard-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.3fr) minmax(280px, .7fr);
+  gap: 16px;
+  margin-top: 16px
+}
+
+.management-dashboard-grid>.card {
+  min-width: 0
+}
+
+.management-section-heading {
+  margin-bottom: 20px
+}
+
+.management-section-heading h2 {
+  margin-bottom: 4px
+}
+
+.management-section-heading p {
+  margin: 0
+}
+
+.management-cost-chart {
+  display: grid;
+  gap: 18px
+}
+
+.management-cost-chart__row {
+  display: grid;
+  grid-template-columns: 100px minmax(0, 1fr) minmax(115px, auto);
+  align-items: center;
+  gap: 12px
+}
+
+.management-cost-chart__track {
+  height: 12px;
+  overflow: hidden;
+  border-radius: 999px;
+  background: var(--color-surface-2)
+}
+
+.management-cost-chart__bar {
+  display: block;
+  height: 100%;
+  border-radius: inherit;
+  background: var(--app-accent)
+}
+
+.management-cost-chart__bar--maintenance {
+  background: var(--color-warning, #c88619)
+}
+
+.management-total-cost {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  margin: 20px 0 8px;
+  padding-top: 16px;
+  border-top: 1px solid var(--color-border)
+}
+
+.management-status-list {
+  display: grid;
+  gap: 10px
+}
+
+.management-status-list a {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 12px 0;
+  border-bottom: 1px solid var(--color-border);
+  color: inherit;
+  text-decoration: none
+}
+
+.management-range {
+  display: grid;
+  gap: 6px;
+  min-width: 180px;
+  font-size: var(--font-size-sm)
+}
+
+.management-range select {
+  min-height: 42px
+}
+
+.management-capability {
+  display: grid;
+  gap: 12px;
+  margin-top: 16px
+}
+
+.management-capability h2,
+.management-capability p {
+  margin: 0
+}
+
+.management-capability code {
+  overflow-wrap: anywhere
+}
+
+.management-capability-note {
+  margin-top: 16px
+}
+
+.management-permission {
+  display: inline-block;
+  margin: 2px;
+  padding: 3px 7px;
+  border-radius: var(--radius-sm);
+  background: var(--color-surface-2);
+  font-size: var(--font-size-xs)
+}
+
+.management-workflow-stats {
+  margin-top: 16px
+}
+
+.management-message-list {
+  display: grid;
+  gap: 10px
+}
+
+.management-message-row,
+.management-conversation {
+  display: grid;
+  gap: 5px;
+  padding: 12px;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  color: inherit;
+  text-decoration: none
+}
+
+.management-message-row:hover,
+.management-conversation:hover,
+.management-conversation.is-active {
+  background: var(--color-surface-2)
+}
+
+.management-message-row p,
+.management-message p {
+  margin: 0;
+  overflow-wrap: anywhere
+}
+
+.management-message-row span,
+.management-conversation span,
+.management-message-row small,
+.management-conversation small {
+  color: var(--color-text-muted);
+  font-size: var(--font-size-xs)
+}
+
+.management-messages-layout {
+  display: grid;
+  grid-template-columns: minmax(240px, .75fr) minmax(0, 1.5fr);
+  gap: 16px;
+  margin-top: 16px
+}
+
+.management-conversations,
+.management-thread {
+  min-width: 0
+}
+
+.management-conversations {
+  display: grid;
+  align-content: start;
+  gap: 8px
+}
+
+.management-message-list {
+  display: grid;
+  gap: 12px;
+  margin: 20px 0
+}
+
+.management-message {
+  display: grid;
+  gap: 8px;
+  padding: 14px;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md)
+}
+
+.management-message>div {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px
+}
+
+.management-message time {
+  color: var(--color-text-muted);
+  font-size: var(--font-size-xs)
+}
+
+.management-thread>p {
+  margin-top: 6px
+}
+
+.management-row-actions {
+  display: flex;
+  align-items: flex-start;
+  gap: 6px;
+  flex-wrap: wrap;
+  min-width: 150px
+}
+
+.management-row-edit {
+  position: relative
+}
+
+.management-row-edit summary,
+.management-message-actions summary {
+  cursor: pointer;
+  color: var(--color-blue);
+  font-size: var(--font-size-sm);
+  font-weight: var(--font-weight-semibold)
+}
+
+.management-row-edit form,
+.management-message-actions form {
+  display: grid;
+  gap: 8px;
+  min-width: 210px;
+  margin-top: 8px;
+  padding: 12px;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  background: #fff;
+  box-shadow: var(--shadow-md)
+}
+
+.management-row-edit .field,
+.management-message-actions .field {
+  font-size: var(--font-size-sm)
+}
+
+.management-row-edit input,
+.management-row-edit select,
+.management-message-actions textarea {
+  width: 100%;
+  padding: .55rem .65rem;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-sm);
+  background: #fff
+}
+
+.management-approval-state {
+  display: block;
+  color: var(--color-success);
+  font-size: var(--font-size-xs);
+  font-weight: var(--font-weight-semibold)
+}
+
+.management-feedback {
+  position: sticky;
+  top: calc(var(--header-height) + 8px);
+  z-index: 2;
+  margin: 0 0 12px;
+  padding: 10px 14px;
+  border: 1px solid var(--color-teal);
+  border-radius: var(--radius-md);
+  background: #effaf8
+}
+
+.management-feedback--error {
+  border-color: var(--color-danger);
+  background: var(--color-danger-bg);
+  color: var(--color-danger)
+}
+
+.management-messages-layout.chat-workspace {
+  grid-template-columns: minmax(250px, 320px) minmax(0, 1fr)
+}
+
+.management-conversations.chat-sidebar {
+  padding: 0 !important
+}
+
+.management-conversations .management-conversation.chat-list-item {
+  border-bottom: 1px solid #eef0f2
+}
+
+.management-thread.chat-thread {
+  padding: 0 !important
+}
+
+.management-message-list.chat-message-stream {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin: 0
+}
+
+.management-thread__head {
+  flex-wrap: wrap
+}
+
+.management-thread__actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-left: auto
+}
+
+.management-thread__head .management-row-edit form {
+  position: absolute;
+  right: 0;
+  z-index: 2
+}
+
+.management-message.chat-bubble {
+  display: grid;
+  gap: 8px;
+  width: fit-content;
+  padding: 10px 12px
+}
+
+.management-message.chat-bubble--outgoing {
+  align-self: flex-end
+}
+
+.management-message.chat-bubble p {
+  margin: 0
+}
+
+.management-message-actions {
+  justify-self: end
+}
+
+.management-message-compose.chat-compose {
+  display: flex
+}
+
+.management-message-compose textarea {
+  flex: 1
+}
+
+@media(max-width:760px) {
+  .management-dashboard-stats {
+    grid-template-columns: repeat(2, minmax(0, 1fr))
+  }
+}
+
+@media(max-width:760px) {
+
+  .management-dashboard-grid,
+  .management-messages-layout,
+  .management-messages-layout.chat-workspace {
+    grid-template-columns: 1fr
+  }
+}
+
+@media(max-width:520px) {
+  .management-dashboard-stats {
+    grid-template-columns: 1fr
+  }
+
+  .management-range {
+    width: 100%
+  }
+
+  .management-cost-chart__row {
+    grid-template-columns: 78px minmax(0, 1fr);
+    gap: 8px
+  }
+
+  .management-cost-chart__row strong {
+    grid-column: 2
+  }
+
+  .management-total-cost {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 4px
+  }
+}
+
+@media(max-width:767px) {
+  body[data-app="management"] .app-shell__header {
+    width: 100%;
+    min-width: 0;
+    gap: 8px;
+    padding-inline: 10px
+  }
+
+  body[data-app="management"] .app-shell__header .header-actions {
+    min-width: 0;
+    gap: 6px
+  }
+
+  body[data-app="management"] .app-shell__header .header-actions .small,
+  body[data-app="management"] .app-shell__header .header-actions .btn--ghost {
+    display: none
+  }
+
+  body[data-app="management"] .app-shell__main {
+    width: 100%;
+    min-width: 0;
+    box-sizing: border-box
+  }
+
+  body[data-app="management"] .page-head {
+    align-items: stretch;
+    flex-direction: column;
+    gap: 12px
+  }
+
+  body[data-app="management"] .page-head>div:first-child {
+    min-width: 0
+  }
+
+  .management-range {
+    width: 100%;
+    max-width: 100%
+  }
+}

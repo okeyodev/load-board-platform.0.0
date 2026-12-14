@@ -1,0 +1,393 @@
+/* components.css — Reusable components. Built once, reused everywhere. */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: .5rem;
+  padding: .65rem 1.1rem;
+  border-radius: var(--radius-md);
+  font-weight: var(--font-weight-semibold);
+  font-size: var(--font-size-sm);
+  line-height: 1;
+  border: 1px solid transparent;
+  transition: background var(--duration-fast) var(--ease), box-shadow var(--duration-fast)
+}
+
+.btn--primary {
+  background: var(--color-blue);
+  color: #fff
+}
+
+.btn--primary:hover {
+  background: var(--color-blue-600)
+}
+
+.btn--navy {
+  background: var(--color-navy);
+  color: #fff
+}
+
+.btn--secondary {
+  background: var(--color-surface);
+  border-color: var(--color-border);
+  color: var(--color-text)
+}
+
+.btn--outline {
+  background: transparent;
+  border-color: var(--color-blue);
+  color: var(--color-blue)
+}
+
+.btn--danger {
+  background: var(--color-danger);
+  color: #fff
+}
+
+.btn--ghost {
+  background: transparent;
+  color: var(--color-text)
+}
+
+.btn:disabled {
+  opacity: .55;
+  cursor: not-allowed
+}
+
+.btn--sm {
+  padding: .5rem .8rem
+}
+
+.btn--lg {
+  padding: .9rem 1.4rem;
+  font-size: var(--font-size-base)
+}
+
+.card {
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-sm);
+  padding: var(--space-5)
+}
+
+.kpi-card {
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  padding: var(--space-5);
+  box-shadow: var(--shadow-sm)
+}
+
+.kpi-card__label {
+  font-size: var(--font-size-sm);
+  color: var(--color-text-muted)
+}
+
+.kpi-card__value {
+  font-size: var(--font-size-2xl);
+  font-weight: var(--font-weight-bold);
+  margin: var(--space-2) 0
+}
+
+.badge {
+  display: inline-flex;
+  align-items: center;
+  padding: .22rem .6rem;
+  border-radius: var(--radius-full);
+  font-size: var(--font-size-xs);
+  font-weight: var(--font-weight-semibold)
+}
+
+.badge--success {
+  background: var(--color-success-bg);
+  color: var(--color-success)
+}
+
+.badge--warning {
+  background: var(--color-warning-bg);
+  color: var(--color-warning)
+}
+
+.badge--danger {
+  background: var(--color-danger-bg);
+  color: var(--color-danger)
+}
+
+.badge--info {
+  background: var(--color-info-bg);
+  color: var(--color-info)
+}
+
+.badge--neutral {
+  background: var(--color-grey-bg);
+  color: var(--color-text-muted)
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: .35rem
+}
+
+.field label {
+  font-size: var(--font-size-sm);
+  font-weight: var(--font-weight-medium)
+}
+
+.field input,
+.field select,
+.field textarea {
+  padding: .65rem .85rem;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  background: #fff;
+  width: 100%
+}
+
+.field input:focus,
+.field select:focus,
+.field textarea:focus {
+  border-color: var(--color-blue);
+  box-shadow: 0 0 0 3px var(--color-blue-100);
+  outline: none
+}
+
+.field__error {
+  font-size: var(--font-size-xs);
+  color: var(--color-danger)
+}
+
+.field--invalid input {
+  border-color: var(--color-danger)
+}
+
+.table-wrap {
+  overflow-x: auto;
+  background: #fff;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg)
+}
+
+table.data th {
+  text-align: left;
+  font-size: var(--font-size-xs);
+  text-transform: uppercase;
+  letter-spacing: .06em;
+  color: var(--color-text-muted);
+  padding: .8rem 1rem;
+  border-bottom: 1px solid var(--color-border);
+  background: var(--color-surface-2)
+}
+
+table.data td {
+  padding: .9rem 1rem;
+  border-bottom: 1px solid var(--color-border);
+  font-size: var(--font-size-sm)
+}
+
+table.data tr:last-child td {
+  border-bottom: 0
+}
+
+.tabs {
+  display: flex;
+  gap: var(--space-2);
+  border-bottom: 1px solid var(--color-border);
+  margin-bottom: var(--space-4);
+  overflow-x: auto
+}
+
+.tabs a,
+.tabs button {
+  padding: .65rem .9rem;
+  font-size: var(--font-size-sm);
+  font-weight: var(--font-weight-medium);
+  color: var(--color-text-muted);
+  white-space: nowrap
+}
+
+.tabs a[aria-current="page"],
+.tabs button[aria-current="true"] {
+  color: var(--color-navy);
+  border-bottom: 2px solid var(--color-blue)
+}
+
+.alert {
+  padding: var(--space-4);
+  border-radius: var(--radius-md);
+  font-size: var(--font-size-sm);
+  border: 1px solid var(--color-border)
+}
+
+.alert--success {
+  background: var(--color-success-bg)
+}
+
+.alert--warning {
+  background: var(--color-warning-bg)
+}
+
+.alert--danger {
+  background: var(--color-danger-bg)
+}
+
+.alert--info {
+  background: var(--color-info-bg)
+}
+
+.empty {
+  padding: var(--space-10) var(--space-4);
+  text-align: center;
+  color: var(--color-text-muted)
+}
+
+.empty h3 {
+  margin-bottom: var(--space-2)
+}
+
+.skeleton {
+  height: 18px;
+  border-radius: 6px;
+  background: linear-gradient(90deg, #EDF1F5 25%, #F8FAFC 50%, #EDF1F5 75%);
+  background-size: 200% 100%;
+  animation: shimmer 1.2s infinite
+}
+
+@keyframes shimmer {
+  to {
+    background-position: -200% 0
+  }
+}
+
+.modal-backdrop {
+  position: fixed;
+  inset: 0;
+  background: rgba(11, 26, 43, .5);
+  display: none;
+  place-items: center;
+  z-index: var(--z-modal);
+  padding: var(--space-4)
+}
+
+.modal-backdrop.open {
+  display: grid
+}
+
+.modal {
+  background: #fff;
+  border-radius: var(--radius-lg);
+  max-width: 560px;
+  width: 100%;
+  padding: var(--space-6);
+  box-shadow: var(--shadow-lg)
+}
+
+.toast-wrap {
+  position: fixed;
+  right: var(--space-4);
+  bottom: var(--space-4);
+  z-index: var(--z-toast);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2)
+}
+
+.toast {
+  background: var(--color-navy);
+  color: #fff;
+  padding: .8rem 1rem;
+  border-radius: var(--radius-md);
+  font-size: var(--font-size-sm);
+  box-shadow: var(--shadow-lg)
+}
+
+.timeline {
+  border-left: 2px solid var(--color-border);
+  padding-left: var(--space-5);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-5)
+}
+
+.timeline__item {
+  position: relative
+}
+
+.timeline__item::before {
+  content: "";
+  position: absolute;
+  left: calc(var(--space-5) * -1 - 6px);
+  top: 6px;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: var(--color-teal);
+  border: 2px solid #fff;
+  box-shadow: 0 0 0 1px var(--color-border)
+}
+
+/* Drawer — safety net. Public header NO LONGER uses a drawer (see global.css mobile menu). Any other drawer must stay off-canvas until .open. */
+.drawer-backdrop {
+  position: fixed;
+  inset: 0;
+  background: rgba(11, 26, 43, .5);
+  z-index: var(--z-drawer);
+  display: none
+}
+
+.drawer-backdrop.open {
+  display: block
+}
+
+.drawer {
+  position: fixed;
+  top: 0;
+  bottom: 0;
+  width: min(360px, 90vw);
+  background: #fff;
+  z-index: calc(var(--z-drawer) + 1);
+  box-shadow: var(--shadow-lg);
+  display: flex;
+  flex-direction: column;
+  transform: translateX(100%);
+  transition: transform var(--duration-slow) var(--ease);
+  visibility: hidden
+}
+
+.drawer--left {
+  left: 0;
+  right: auto;
+  transform: translateX(-100%)
+}
+
+.drawer--right {
+  right: 0;
+  left: auto
+}
+
+.drawer.open {
+  transform: translateX(0);
+  visibility: visible
+}
+
+.drawer__header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: var(--space-4) var(--space-5);
+  border-bottom: 1px solid var(--color-border)
+}
+
+.drawer__body {
+  padding: var(--space-5);
+  overflow-y: auto;
+  flex: 1
+}
+
+.drawer__footer {
+  padding: var(--space-4) var(--space-5);
+  border-top: 1px solid var(--color-border);
+  display: flex;
+  gap: var(--space-3)
+}

@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Get a Quote — LoadBoard Logistics</title>
+  <meta name="description" content="Indicative estimate + route to full quotation.">
+  <link rel="stylesheet" href="../css/reset.css">
+  <link rel="stylesheet" href="../css/variables.css">
+  <link rel="stylesheet" href="../css/typography.css">
+  <link rel="stylesheet" href="../css/global.css">
+  <link rel="stylesheet" href="../css/components.css">
+  <link rel="stylesheet" href="../css/public.css">
+</head>
+
+<body data-app="public"><a class="skip-link" href="#main">Skip to content</a>
+  <header class="public-header" id="public-header">
+    <div class="public-header__inner"><button class="icon-btn public-header__menu-btn" data-menu-toggle
+        aria-expanded="false" aria-controls="public-mobile-menu" aria-label="Open menu">☰</button><a class="logo"
+        href="../index.html">Load<span>Board</span></a>
+      <nav class="public-nav" aria-label="Primary"><a href="../index.html">Home</a><a
+          href="services.html">Services</a><a href="how-it-works.html">How It Works</a><a href="track.html">Track
+          Shipment</a><a href="about.html">About Us</a><a href="faq.html">FAQ</a><a href="contact.html">Contact</a>
+      </nav>
+      <div class="public-header__actions"><a class="btn btn--ghost" href="../auth/login.html">Sign In</a><a
+          class="btn btn--primary" href="quote.html">Get a Quote</a></div>
+    </div>
+    <nav class="public-header__mobile-menu" id="public-mobile-menu" data-mobile-menu hidden aria-label="Mobile menu"><a
+        href="../index.html">Home</a><a href="services.html">Services</a><a href="how-it-works.html">How It Works</a><a
+        href="quote.html">Get a Quote</a><a href="track.html">Track Shipment</a><a href="about.html">About Us</a><a
+        href="faq.html">FAQ</a><a href="contact.html">Contact</a><a class="btn btn--secondary"
+        href="../auth/login.html">Sign In</a><a class="btn btn--primary" href="quote.html">Get a Quote</a></nav>
+  </header>
+  <main id="main" class="container">
+    <nav class="breadcrumb" style="margin-top:24px"><a href="../index.html">Home</a> / <span aria-current="page">Get a
+        Quote</span></nav>
+    <h1 style="margin-top:8px">Get a Quote</h1>
+    <p class="lead">Fill in your shipment. Get an indicative estimate when the configured pricing service supports it,
+      then create an account for a full, confirmed quotation.</p>
+    <div class="alert alert--info" style="margin-top:16px" data-pricing-note></div>
+    <form class="card" id="quote-form" method="post" style="margin-top:16px" novalidate>
+      <h2>Shipment details</h2>
+      <div class="grid-2" style="margin-top:16px">
+        <div class="field"><label for="q-origin">Origin *</label><input id="q-origin" name="origin" required
+            placeholder="e.g. Lagos, Lagos"></div>
+        <div class="field"><label for="q-dest">Destination *</label><input id="q-dest" name="destination" required
+            placeholder="e.g. Abuja, FCT"></div>
+        <div class="field"><label for="q-cargo">Cargo type *</label><select id="q-cargo" name="cargoType" class="input">
+            <option value="">Select cargo type</option>
+            <option>General cargo</option>
+            <option>Electronics</option>
+            <option>Building materials</option>
+            <option>FMCG</option>
+            <option>Textiles</option>
+            <option>Machinery</option>
+            <option>Furniture</option>
+            <option>Other</option>
+          </select></div>
+        <div class="field"><label for="q-weight">Weight (kg) *</label><input id="q-weight" name="weightKg" type="number"
+            min="1" max="100000" required placeholder="e.g. 2400"></div>
+        <div class="field"><label for="q-length">Length (cm)</label><input id="q-length" name="lengthCm" type="number"
+            min="0" placeholder="e.g. 120"></div>
+        <div class="field"><label for="q-width">Width (cm)</label><input id="q-width" name="widthCm" type="number"
+            min="0" placeholder="e.g. 80"></div>
+        <div class="field"><label for="q-height">Height (cm)</label><input id="q-height" name="heightCm" type="number"
+            min="0" placeholder="e.g. 100"></div>
+        <div class="field"><label for="q-vehicle">Vehicle type *</label><select id="q-vehicle" name="vehicleType"
+            class="input">
+            <option value="">Select vehicle type</option>
+            <option>5-ton van</option>
+            <option>10-ton box truck</option>
+            <option>20-ton flatbed</option>
+            <option>40-ft trailer</option>
+            <option>Delivery bike</option>
+            <option>Let Operations recommend</option>
+          </select></div>
+        <div class="field"><label for="q-date">Pickup date *</label><input id="q-date" name="pickupDate" type="date"
+            required></div>
+        <div class="field"><label for="q-notes">Notes (optional)</label><input id="q-notes" name="notes"
+            placeholder="Loading access, fragile, etc."></div>
+      </div>
+      <p class="small muted" style="margin-top:8px" data-volumetric></p>
+      <h2 style="margin-top:24px">Your details</h2>
+      <div class="grid-2" style="margin-top:12px">
+        <div class="field"><label for="q-name">Full name *</label><input id="q-name" name="fullName" required
+            placeholder="Adaeze Okafor"></div>
+        <div class="field"><label for="q-email">Email *</label><input id="q-email" name="email" type="email" required
+            placeholder="you@example.ng"></div>
+        <div class="field"><label for="q-phone">Phone *</label><input id="q-phone" name="phone" type="tel" required
+            placeholder="0803 000 0000"></div>
+        <div class="field"><label for="q-company">Company (optional)</label><input id="q-company" name="company"
+            placeholder="Company Ltd"></div>
+      </div>
+      <button class="btn btn--primary btn--lg" style="margin-top:20px;width:100%" type="submit">Calculate indicative
+        estimate</button>
+      <p class="small muted" style="margin-top:8px">By submitting, you agree to our <a class="link"
+          href="terms.html">Terms</a> and <a class="link" href="privacy.html">Privacy Policy</a>. This is not a
+        confirmed booking.</p>
+    </form>
+    <div class="card hidden" id="quote-result" style="margin-top:16px"></div>
+    <div class="grid-2" style="margin-top:16px">
+      <div class="card">
+        <h3>Want a confirmed price?</h3>
+        <p class="muted">Create an account to receive a formal quotation, compare offers, and book.</p><a
+          class="btn btn--primary" style="margin-top:12px" href="../auth/register.html">Create account</a>
+      </div>
+      <div class="card">
+        <h3>Need help choosing a vehicle?</h3>
+        <p class="muted">Talk to Operations for vehicle, ETA and contract advice.</p><a class="btn btn--secondary"
+          style="margin-top:12px" href="contact.html">Contact Operations</a>
+      </div>
+    </div>
+  </main>
+  <footer class="public-footer" id="public-footer">
+    <div class="public-footer__inner">
+      <div><a class="logo" style="color:#fff" href="../index.html">Load<span>Board</span></a>
+        <p class="small" style="margin-top:12px">Company-owned fleet of trucks, vans and bikes. Reliable, transparent
+          logistics across Nigeria.</p>
+        <p class="small" style="margin-top:12px">Lagos · Abuja · Port Harcourt · Kano · Onitsha</p>
+      </div>
+      <div>
+        <h4 style="color:#fff">Services</h4><a href="services.html">Full Truckload</a><a href="services.html">Part
+          Load</a><a href="services.html">Express Delivery</a><a href="services.html">Bike Delivery</a><a
+          href="quote.html">Get a Quote</a>
+      </div>
+      <div>
+        <h4 style="color:#fff">Company</h4><a href="about.html">About Us</a><a href="how-it-works.html">How It
+          Works</a><a href="faq.html">FAQ</a><a href="contact.html">Contact</a>
+      </div>
+      <div>
+        <h4 style="color:#fff">Support & Legal</h4><a href="track.html">Track Shipment</a><a
+          href="../auth/login.html">Sign In</a><a href="../auth/register.html">Create Account</a><a
+          href="terms.html">Terms and Conditions</a><a href="privacy.html">Privacy Policy</a>
+      </div>
+    </div>
+    <div class="container">
+      <div class="public-footer__bottom"><span>© 2026 LoadBoard Logistics. All rights reserved.</span><span>NGN ·
+          Nigeria · Trucks, vans & bikes</span></div>
+    </div>
+  </footer>
+  <script
+    type="module">import { loadComponents } from "../js/components/loader.js"; import { initAllComponents } from "../js/components/index.js"; await loadComponents([{ selector: "#public-header", url: "../components/public/header.html" }, { selector: "#public-footer", url: "../components/public/footer.html" }]); await initAllComponents(document);</script>
+  <script type="module" src="../js/public/quote.js"></script>
+  <script>
+    /* Public mobile menu — plain script, works even if modules / fetch fail. One delegated listener for the whole page. */
+    (function () { function closeMenu() { var m = document.querySelector('[data-mobile-menu]'); var b = document.querySelector('[data-menu-toggle]'); if (m) { m.classList.remove('open'); m.hidden = true; } if (b) { b.setAttribute('aria-expanded', 'false'); b.textContent = '\u2630'; b.setAttribute('aria-label', 'Open menu'); } } document.addEventListener('click', function (e) { var btn = e.target.closest('[data-menu-toggle]'); if (btn) { var menu = document.querySelector('[data-mobile-menu]'); if (!menu) return; var isOpen = menu.classList.contains('open'); if (isOpen) { closeMenu(); } else { menu.classList.add('open'); menu.hidden = false; btn.setAttribute('aria-expanded', 'true'); btn.textContent = '\u2715'; btn.setAttribute('aria-label', 'Close menu'); } return; } if (e.target.closest('[data-mobile-menu] a')) { closeMenu(); } }); document.addEventListener('keydown', function (e) { if (e.key === 'Escape') closeMenu(); }); window.addEventListener('resize', function () { if (window.innerWidth >= 1024) closeMenu(); }); })();
+  </script>
+</body>
+
+</html>

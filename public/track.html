@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Track Shipment — LoadBoard Logistics</title>
+  <meta name="description" content="Authorised public tracking by reference.">
+  <link rel="stylesheet" href="../css/reset.css">
+  <link rel="stylesheet" href="../css/variables.css">
+  <link rel="stylesheet" href="../css/typography.css">
+  <link rel="stylesheet" href="../css/global.css">
+  <link rel="stylesheet" href="../css/components.css">
+  <link rel="stylesheet" href="../css/public.css">
+</head>
+
+<body data-app="public"><a class="skip-link" href="#main">Skip to content</a>
+  <header class="public-header" id="public-header">
+    <div class="public-header__inner"><button class="icon-btn public-header__menu-btn" data-menu-toggle
+        aria-expanded="false" aria-controls="public-mobile-menu" aria-label="Open menu">☰</button><a class="logo"
+        href="../index.html">Load<span>Board</span></a>
+      <nav class="public-nav" aria-label="Primary"><a href="../index.html">Home</a><a
+          href="services.html">Services</a><a href="how-it-works.html">How It Works</a><a href="track.html">Track
+          Shipment</a><a href="about.html">About Us</a><a href="faq.html">FAQ</a><a href="contact.html">Contact</a>
+      </nav>
+      <div class="public-header__actions"><a class="btn btn--ghost" href="../auth/login.html">Sign In</a><a
+          class="btn btn--primary" href="quote.html">Get a Quote</a></div>
+    </div>
+    <nav class="public-header__mobile-menu" id="public-mobile-menu" data-mobile-menu hidden aria-label="Mobile menu"><a
+        href="../index.html">Home</a><a href="services.html">Services</a><a href="how-it-works.html">How It Works</a><a
+        href="quote.html">Get a Quote</a><a href="track.html">Track Shipment</a><a href="about.html">About Us</a><a
+        href="faq.html">FAQ</a><a href="contact.html">Contact</a><a class="btn btn--secondary"
+        href="../auth/login.html">Sign In</a><a class="btn btn--primary" href="quote.html">Get a Quote</a></nav>
+  </header>
+  <main id="main" class="container">
+    <nav class="breadcrumb" style="margin-top:24px"><a href="../index.html">Home</a> / <span aria-current="page">Track
+        Shipment</span></nav>
+    <h1 style="margin-top:8px">Track Shipment</h1>
+    <p class="lead">Enter your tracking reference. We show authorised public status only.</p>
+    <form class="card" id="track-form" method="post" style="margin-top:16px">
+      <div class="field"><label for="t-ref">Tracking reference *</label><input id="t-ref" name="reference" required
+          placeholder="e.g. TRK-2026-00001" style="text-transform:uppercase"></div><button class="btn btn--primary"
+        style="margin-top:12px" type="submit">Track shipment</button>
+      <p class="small muted" style="margin-top:8px">Try a demo reference:</p>
+      <div class="row"><button type="button" class="btn btn--secondary btn--sm"
+          data-fill-ref="TRK-2026-00001">TRK-2026-00001 · In transit</button><button type="button"
+          class="btn btn--secondary btn--sm" data-fill-ref="TRK-2026-00002">TRK-2026-00002 · Out for
+          delivery</button><button type="button" class="btn btn--secondary btn--sm"
+          data-fill-ref="TRK-2026-00003">TRK-2026-00003 · Delivered</button><button type="button"
+          class="btn btn--secondary btn--sm" data-fill-ref="TRK-2026-00004">TRK-2026-00004 · Picked up</button></div>
+    </form>
+    <div class="card hidden" id="track-result" style="margin-top:16px"></div>
+    <div class="card" style="margin-top:16px">
+      <h3>What tracking shows — and what it does not</h3>
+      <p class="muted">Shows: reference, status, route, timeline, ETA, last update. Does not show: customer name, phone,
+        email, driver name or phone, vehicle plate, price, or invoice data. For full details, sign in with the booking
+        account.</p><a class="btn btn--ghost" style="padding-left:0" href="../auth/login.html">Sign in →</a>
+    </div>
+  </main>
+  <footer class="public-footer" id="public-footer">
+    <div class="public-footer__inner">
+      <div><a class="logo" style="color:#fff" href="../index.html">Load<span>Board</span></a>
+        <p class="small" style="margin-top:12px">Company-owned fleet of trucks, vans and bikes. Reliable, transparent
+          logistics across Nigeria.</p>
+        <p class="small" style="margin-top:12px">Lagos · Abuja · Port Harcourt · Kano · Onitsha</p>
+      </div>
+      <div>
+        <h4 style="color:#fff">Services</h4><a href="services.html">Full Truckload</a><a href="services.html">Part
+          Load</a><a href="services.html">Express Delivery</a><a href="services.html">Bike Delivery</a><a
+          href="quote.html">Get a Quote</a>
+      </div>
+      <div>
+        <h4 style="color:#fff">Company</h4><a href="about.html">About Us</a><a href="how-it-works.html">How It
+          Works</a><a href="faq.html">FAQ</a><a href="contact.html">Contact</a>
+      </div>
+      <div>
+        <h4 style="color:#fff">Support & Legal</h4><a href="track.html">Track Shipment</a><a
+          href="../auth/login.html">Sign In</a><a href="../auth/register.html">Create Account</a><a
+          href="terms.html">Terms and Conditions</a><a href="privacy.html">Privacy Policy</a>
+      </div>
+    </div>
+    <div class="container">
+      <div class="public-footer__bottom"><span>© 2026 LoadBoard Logistics. All rights reserved.</span><span>NGN ·
+          Nigeria · Trucks, vans & bikes</span></div>
+    </div>
+  </footer>
+  <script
+    type="module">import { loadComponents } from "../js/components/loader.js"; import { initAllComponents } from "../js/components/index.js"; await loadComponents([{ selector: "#public-header", url: "../components/public/header.html" }, { selector: "#public-footer", url: "../components/public/footer.html" }]); await initAllComponents(document);</script>
+  <script type="module" src="../js/public/track.js"></script>
+  <script>
+    /* Public mobile menu — plain script, works even if modules / fetch fail. One delegated listener for the whole page. */
+    (function () { function closeMenu() { var m = document.querySelector('[data-mobile-menu]'); var b = document.querySelector('[data-menu-toggle]'); if (m) { m.classList.remove('open'); m.hidden = true; } if (b) { b.setAttribute('aria-expanded', 'false'); b.textContent = '\u2630'; b.setAttribute('aria-label', 'Open menu'); } } document.addEventListener('click', function (e) { var btn = e.target.closest('[data-menu-toggle]'); if (btn) { var menu = document.querySelector('[data-mobile-menu]'); if (!menu) return; var isOpen = menu.classList.contains('open'); if (isOpen) { closeMenu(); } else { menu.classList.add('open'); menu.hidden = false; btn.setAttribute('aria-expanded', 'true'); btn.textContent = '\u2715'; btn.setAttribute('aria-label', 'Close menu'); } return; } if (e.target.closest('[data-mobile-menu] a')) { closeMenu(); } }); document.addEventListener('keydown', function (e) { if (e.key === 'Escape') closeMenu(); }); window.addEventListener('resize', function () { if (window.innerWidth >= 1024) closeMenu(); }); })();
+  </script>
+</body>
+
+</html>

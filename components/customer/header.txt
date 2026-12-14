@@ -1,0 +1,18 @@
+<button class="icon-btn app-shell__nav-toggle" type="button" data-action="toggle-sidebar" aria-controls="app-sidebar" aria-label="Collapse navigation" aria-expanded="true" title="Collapse navigation">
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+</button>
+<a class="logo app-shell__brand" href="../index.html" aria-label="LoadBoard home">
+  <svg class="brand-mark" viewBox="0 0 40 40" aria-hidden="true"><path class="nav-mark__ring" d="M20 3.5a16.5 16.5 0 1 0 0 33 16.5 16.5 0 0 0 0-33Z"/><path class="nav-mark__route" d="M10 24h7l4-9 4 9h5"/><circle class="nav-mark__dot" cx="10" cy="24" r="2"/><circle class="nav-mark__dot nav-mark__dot--end" cx="30" cy="24" r="2"/></svg>
+  <span class="brand-wordmark">Load<span>Board</span></span>
+</a>
+<div class="global-search">
+  <label class="sr-only" for="global-search">Search anything</label>
+  <input id="global-search" type="search" placeholder="Search anything...">
+</div>
+<div class="header-actions">
+  <button class="icon-btn" aria-label="Notifications">🔔</button>
+  <a class="btn btn--ghost" href="#">Help</a>
+  <span class="avatar" data-user-avatar role="img" aria-label="User profile">A</span>
+  <span class="small" data-user-name>User</span>
+  <button class="btn btn--secondary btn--sm" data-action="logout">Logout</button>
+</div>

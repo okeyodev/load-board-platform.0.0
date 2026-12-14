@@ -1,0 +1,109 @@
+/* variables.css — Central design tokens. Single source of truth.
+   Source: DOC 03 UX/UI + Screen Inventory §2.2. Do not hard-code colours elsewhere. */
+:root {
+  /* Brand — DOC 03 §3.2 */
+  --color-navy: #10243A;
+  --color-navy-900: #0B1A2B;
+  --color-navy-700: #162F4D;
+  --color-navy-100: #E6EBF0;
+  --color-blue: #1769AA;
+  --color-blue-600: #125A92;
+  --color-blue-100: #E3EFF8;
+  --color-teal: #13A89E;
+  --color-teal-600: #0E8A81;
+  --color-teal-100: #DFF5F2;
+  --color-grey-bg: #F2F5F9;
+  --color-surface: #FFFFFF;
+  --color-surface-2: #F8FAFC;
+  --color-text: #1A2332;
+  --color-text-muted: #5B6B7F;
+  --color-text-inverse: #FFFFFF;
+  --color-border: #DCE3EC;
+  --color-border-strong: #B9C6D3;
+  --color-focus: #1769AA;
+  /* Status */
+  --color-success: #0E8A4A;
+  --color-success-bg: #E3F5EB;
+  --color-warning: #B77900;
+  --color-warning-bg: #FEF3C7;
+  --color-danger: #C0262C;
+  --color-danger-bg: #FDECEC;
+  --color-info: #1769AA;
+  --color-info-bg: #E3EFF8;
+  /* Typography */
+  --font-family: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-family-alt: "Manrope", "Inter", system-ui, sans-serif;
+  --font-size-xs: .75rem;
+  --font-size-sm: .875rem;
+  --font-size-base: 1rem;
+  --font-size-lg: 1.125rem;
+  --font-size-xl: 1.25rem;
+  --font-size-2xl: 1.5rem;
+  --font-size-3xl: 1.875rem;
+  --font-size-4xl: 2.25rem;
+  --font-weight-regular: 400;
+  --font-weight-medium: 500;
+  --font-weight-semibold: 600;
+  --font-weight-bold: 700;
+  --line-height-tight: 1.25;
+  --line-height-base: 1.5;
+  --line-height-relaxed: 1.65;
+  --font-feature: "tnum" 1, "cv05" 1;
+  font-variant-numeric: tabular-nums;
+  /* Spacing — 4px base */
+  --space-1: .25rem;
+  --space-2: .5rem;
+  --space-3: .75rem;
+  --space-4: 1rem;
+  --space-5: 1.25rem;
+  --space-6: 1.5rem;
+  --space-8: 2rem;
+  --space-10: 2.5rem;
+  --space-12: 3rem;
+  --space-16: 4rem;
+  --space-20: 5rem;
+  /* Layout */
+  --layout-max: 1280px;
+  --layout-max-wide: 1440px;
+  --sidebar-width: 264px;
+  --sidebar-collapsed: 72px;
+  --header-height: 64px;
+  --header-height-mobile: 56px;
+  --content-padding: var(--space-6);
+  --content-padding-mobile: var(--space-4);
+  /* Radius / Border / Shadow */
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 14px;
+  --radius-xl: 20px;
+  --radius-full: 999px;
+  --border-width: 1px;
+  --shadow-sm: 0 1px 2px rgba(16, 36, 58, .06);
+  --shadow-md: 0 4px 12px rgba(16, 36, 58, .08);
+  --shadow-lg: 0 12px 32px rgba(16, 36, 58, .12);
+  --shadow-none: none;
+  /* Z-index */
+  --z-header: 50;
+  --z-sidebar: 60;
+  --z-drawer: 70;
+  --z-modal: 80;
+  --z-toast: 90;
+  /* Motion */
+  --duration-fast: 120ms;
+  --duration-base: 200ms;
+  --duration-slow: 320ms;
+  --ease: out cubic-bezier(.2, .6, .2, 1);
+  /* Breakpoints as tokens (documented; CSS uses media queries) */
+  --bp-mobile: 767px;
+  --bp-tablet: 768px;
+  --bp-desktop: 1024px;
+  --bp-wide: 1440px;
+  /* App-specific accents (same tokens, different emphasis) */
+  --app-public-accent: var(--color-blue);
+  --app-customer-accent: var(--color-teal);
+  --app-operations-accent: var(--color-blue);
+  --app-management-accent: var(--color-navy);
+  --app-driver-accent: var(--color-teal);
+}
+
+/* Dark text on light surfaces is default. No dark-mode override in Prompt 01. */

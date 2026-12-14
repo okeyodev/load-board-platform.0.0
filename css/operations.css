@@ -1,0 +1,560 @@
+/* operations.css — Operations: dense, efficient workspace. Tighter tables, compact cards. */
+body[data-app="operations"] {
+  --app-accent: var(--app-operations-accent)
+}
+
+body[data-app="operations"] table.data td {
+  padding: .65rem 1rem
+}
+
+body[data-app="operations"] .card {
+  padding: var(--space-4)
+}
+
+body[data-app="operations"] .app-shell__main {
+  overflow-x: hidden
+}
+
+body[data-app="operations"] .op-section {
+  margin-top: var(--space-4)
+}
+
+body[data-app="operations"] .op-section h2 {
+  margin-bottom: var(--space-3)
+}
+
+body[data-app="operations"] .op-stats {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: var(--space-3)
+}
+
+body[data-app="operations"] .op-stat {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  min-width: 0
+}
+
+body[data-app="operations"] .op-stat strong {
+  font-size: var(--font-size-xl);
+  overflow-wrap: anywhere
+}
+
+body[data-app="operations"] .op-stat small {
+  font-size: var(--font-size-xs)
+}
+
+body[data-app="operations"] .op-section-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: var(--space-3);
+  flex-wrap: wrap;
+  margin-bottom: var(--space-3)
+}
+
+body[data-app="operations"] .op-section-head h2,
+body[data-app="operations"] .op-section-head p {
+  margin: 0
+}
+
+body[data-app="operations"] .op-filter-bar {
+  display: flex;
+  align-items: flex-end;
+  gap: var(--space-3);
+  flex-wrap: wrap;
+  margin-bottom: var(--space-3)
+}
+
+body[data-app="operations"] .op-filter-bar label,
+body[data-app="operations"] .op-form-grid label,
+body[data-app="operations"] .op-dispatch-form label {
+  display: flex;
+  flex-direction: column;
+  gap: .35rem;
+  min-width: 150px;
+  flex: 1;
+  font-size: var(--font-size-sm);
+  font-weight: var(--font-weight-medium)
+}
+
+body[data-app="operations"] .op-filter-bar input,
+body[data-app="operations"] .op-filter-bar select,
+body[data-app="operations"] .op-form-grid input,
+body[data-app="operations"] .op-form-grid select,
+body[data-app="operations"] .op-form-grid textarea,
+body[data-app="operations"] .op-inline-form input,
+body[data-app="operations"] .op-inline-form select,
+body[data-app="operations"] .op-dispatch-form select,
+body[data-app="operations"] .op-message-form textarea,
+body[data-app="operations"] .op-load-picker select {
+  width: 100%;
+  min-width: 0;
+  padding: .6rem .7rem;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-sm);
+  background: #fff;
+  color: var(--color-text)
+}
+
+body[data-app="operations"] .op-filter-bar--compact {
+  margin: 0 0 var(--space-3)
+}
+
+body[data-app="operations"] .op-view-toggle {
+  display: flex;
+  gap: var(--space-2);
+  margin-bottom: var(--space-3)
+}
+
+body[data-app="operations"] .op-table-wrap {
+  max-width: 100%;
+  overflow-x: auto
+}
+
+body[data-app="operations"] .op-pagination {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-3);
+  padding-top: var(--space-3);
+  font-size: var(--font-size-sm);
+  color: var(--color-text-muted)
+}
+
+body[data-app="operations"] .op-detail-actions {
+  display: flex;
+  gap: var(--space-2);
+  justify-content: flex-end;
+  flex-wrap: wrap;
+  margin-bottom: var(--space-3)
+}
+
+body[data-app="operations"] .op-detail-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: var(--space-3)
+}
+
+body[data-app="operations"] .op-detail-grid div {
+  min-width: 0;
+  padding: .6rem 0;
+  border-bottom: 1px solid var(--color-border)
+}
+
+body[data-app="operations"] .op-detail-grid dt {
+  font-size: var(--font-size-xs);
+  color: var(--color-text-muted)
+}
+
+body[data-app="operations"] .op-detail-grid dd {
+  font-weight: var(--font-weight-semibold);
+  overflow-wrap: anywhere
+}
+
+body[data-app="operations"] .op-detail-columns {
+  margin-top: var(--space-4);
+  align-items: start
+}
+
+body[data-app="operations"] .op-form-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--space-3);
+  margin-top: var(--space-3)
+}
+
+body[data-app="operations"] .op-form-span,
+body[data-app="operations"] .op-form-actions {
+  grid-column: 1/-1
+}
+
+body[data-app="operations"] .op-form-actions {
+  display: flex;
+  justify-content: flex-end
+}
+
+body[data-app="operations"] .op-inline-form {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  flex-wrap: wrap
+}
+
+body[data-app="operations"] .op-inline-form input {
+  flex: 1
+}
+
+body[data-app="operations"] .op-message-list {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  max-height: 420px;
+  overflow: auto;
+  padding: var(--space-2) 0
+}
+
+body[data-app="operations"] .op-message {
+  padding: var(--space-3);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  background: var(--color-surface-2);
+  overflow-wrap: anywhere
+}
+
+body[data-app="operations"] .op-message p {
+  margin: .5rem 0 0;
+  white-space: pre-wrap
+}
+
+body[data-app="operations"] .op-message-form {
+  display: grid;
+  gap: var(--space-2);
+  margin-top: var(--space-3)
+}
+
+body[data-app="operations"] .op-message-form button {
+  justify-self: end
+}
+
+body[data-app="operations"] .op-message.chat-bubble {
+  width: fit-content;
+  background: #fff
+}
+
+body[data-app="operations"] .op-message.chat-bubble--outgoing {
+  background: var(--chat-outgoing)
+}
+
+body[data-app="operations"] .op-message-list.chat-message-stream {
+  max-height: 520px;
+  min-height: 350px
+}
+
+body[data-app="operations"] .op-message-form.chat-compose {
+  display: flex;
+  align-items: flex-end
+}
+
+body[data-app="operations"] .op-message-form.chat-compose textarea {
+  flex: 1
+}
+
+body[data-app="operations"] .op-private {
+  margin-top: var(--space-4);
+  padding: var(--space-3);
+  border: 1px solid var(--color-border-strong);
+  border-radius: var(--radius-md);
+  background: var(--color-surface-2)
+}
+
+body[data-app="operations"] .op-private h3 {
+  margin: var(--space-3) 0 var(--space-2)
+}
+
+body[data-app="operations"] .op-private h3:first-child {
+  margin-top: 0
+}
+
+body[data-app="operations"] .op-private-list {
+  margin-top: var(--space-3);
+  overflow-wrap: anywhere
+}
+
+body[data-app="operations"] .op-private-list p {
+  padding: .5rem 0;
+  border-bottom: 1px solid var(--color-border)
+}
+
+body[data-app="operations"] .op-private-heading {
+  margin-top: var(--space-5)
+}
+
+body[data-app="operations"] .op-negotiation {
+  display: grid;
+  grid-template-columns: minmax(300px, .85fr) minmax(0, 1.15fr);
+  align-items: start;
+  gap: var(--space-4)
+}
+
+body[data-app="operations"] .op-load-picker {
+  display: block;
+  margin-bottom: var(--space-3);
+  font-size: var(--font-size-sm);
+  font-weight: var(--font-weight-medium)
+}
+
+body[data-app="operations"] .op-offer {
+  display: grid;
+  gap: .35rem;
+  padding: var(--space-3) 0;
+  border-bottom: 1px solid var(--color-border);
+  overflow-wrap: anywhere
+}
+
+body[data-app="operations"] .op-messages-layout {
+  display: grid;
+  grid-template-columns: minmax(220px, .65fr) minmax(0, 1.35fr);
+  gap: var(--space-4);
+  align-items: start
+}
+
+body[data-app="operations"] .op-conversation-list {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2)
+}
+
+body[data-app="operations"] .op-conversation-link {
+  display: grid;
+  gap: .25rem;
+  padding: var(--space-3);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  overflow-wrap: anywhere
+}
+
+body[data-app="operations"] .op-conversation-link.active {
+  border-color: var(--color-blue);
+  background: var(--color-surface-2)
+}
+
+body[data-app="operations"] .op-conversation {
+  min-width: 0
+}
+
+body[data-app="operations"] .op-conversation.chat-thread {
+  padding: 0 !important
+}
+
+body[data-app="operations"] .op-conversation-list.chat-sidebar {
+  gap: 4px
+}
+
+body[data-app="operations"] .op-conversation-link.chat-list-item {
+  border: 0;
+  border-bottom: 1px solid #eef0f2;
+  border-radius: 0
+}
+
+body[data-app="operations"] .op-conversation-link.chat-list-item.active {
+  border-color: #eef0f2;
+  background: #f2f6f7
+}
+
+body[data-app="operations"] .op-dispatch-card {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(300px, 1fr);
+  gap: var(--space-4);
+  padding: var(--space-4) 0;
+  border-bottom: 1px solid var(--color-border)
+}
+
+body[data-app="operations"] .op-dispatch-form {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-2);
+  align-items: end
+}
+
+body[data-app="operations"] .op-dispatch-form button {
+  grid-column: 1/-1;
+  justify-self: end
+}
+
+body[data-app="operations"] .op-map-placeholder {
+  display: grid;
+  min-height: 180px;
+  place-items: center;
+  padding: var(--space-4);
+  border: 1px dashed var(--color-border-strong);
+  border-radius: var(--radius-md);
+  background: var(--color-surface-2);
+  color: var(--color-text-muted);
+  text-align: center
+}
+
+body[data-app="operations"] .op-timeline-event {
+  display: grid;
+  gap: .2rem;
+  padding-left: var(--space-3);
+  border-left: 2px solid var(--color-blue)
+}
+
+body[data-app="operations"] .op-private-card {
+  padding: var(--space-3) 0;
+  border-bottom: 1px solid var(--color-border);
+  overflow-wrap: anywhere
+}
+
+body[data-app="operations"] .op-private-card p {
+  margin: .4rem 0
+}
+
+body[data-app="operations"] .op-feedback {
+  padding: var(--space-3);
+  margin-bottom: var(--space-3);
+  border: 1px solid var(--color-teal);
+  border-radius: var(--radius-md);
+  background: var(--color-surface-2)
+}
+
+body[data-app="operations"] .op-feedback[hidden] {
+  display: none
+}
+
+body[data-app="operations"] .op-feedback--error,
+body[data-app="operations"] .op-error {
+  border-color: var(--color-danger, #b42318);
+  color: var(--color-danger, #b42318)
+}
+
+body[data-app="operations"] .op-page-actions {
+  display: flex;
+  gap: var(--space-2);
+  flex-wrap: wrap
+}
+
+.kanban {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  gap: var(--space-3);
+  overflow-x: auto;
+  padding-bottom: var(--space-2)
+}
+
+.kanban__col {
+  background: var(--color-surface-2);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  padding: var(--space-3);
+  min-width: 220px
+}
+
+.kanban__col h2 {
+  display: flex;
+  justify-content: space-between;
+  gap: var(--space-2);
+  font-size: var(--font-size-md);
+  text-transform: capitalize
+}
+
+.op-load-card {
+  display: grid;
+  gap: .5rem;
+  padding: var(--space-3);
+  margin-top: var(--space-2);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  background: #fff;
+  overflow-wrap: anywhere
+}
+
+.op-load-card p {
+  margin: 0
+}
+
+@media(max-width:1023px) {
+  .kanban {
+    grid-template-columns: repeat(3, 1fr)
+  }
+}
+
+@media(max-width:1024px) {
+  body[data-app="operations"] .app-shell__main {
+    padding: var(--space-4)
+  }
+
+  body[data-app="operations"] .op-stats {
+    grid-template-columns: repeat(2, minmax(0, 1fr))
+  }
+
+  body[data-app="operations"] .op-negotiation {
+    grid-template-columns: 1fr
+  }
+
+  body[data-app="operations"] .op-messages-layout {
+    grid-template-columns: 1fr
+  }
+
+  body[data-app="operations"] .op-conversation-list {
+    max-height: 240px;
+    overflow: auto
+  }
+}
+
+@media(max-width:767px) {
+  .kanban {
+    grid-template-columns: 1fr
+  }
+
+  body[data-app="operations"] .app-shell__header {
+    gap: var(--space-2);
+    padding-inline: var(--space-3)
+  }
+
+  body[data-app="operations"] .app-shell__header .header-actions {
+    gap: var(--space-1)
+  }
+
+  body[data-app="operations"] .app-shell__header .header-actions [data-user-name],
+  body[data-app="operations"] .app-shell__header .header-actions .btn--ghost {
+    display: none
+  }
+
+  body[data-app="operations"] .app-shell__header .header-actions .btn {
+    padding: .4rem .55rem
+  }
+
+  body[data-app="operations"] .op-stats {
+    grid-template-columns: 1fr 1fr
+  }
+
+  body[data-app="operations"] .op-detail-grid {
+    grid-template-columns: 1fr 1fr
+  }
+
+  body[data-app="operations"] .op-form-grid {
+    grid-template-columns: 1fr
+  }
+
+  body[data-app="operations"] .op-form-span,
+  body[data-app="operations"] .op-form-actions {
+    grid-column: auto
+  }
+
+  body[data-app="operations"] .op-dispatch-card {
+    grid-template-columns: 1fr
+  }
+
+  body[data-app="operations"] .op-dispatch-form {
+    grid-template-columns: 1fr
+  }
+
+  body[data-app="operations"] .op-dispatch-form button {
+    grid-column: auto;
+    justify-self: stretch
+  }
+
+  body[data-app="operations"] .op-pagination {
+    align-items: flex-start;
+    flex-direction: column
+  }
+
+  body[data-app="operations"] .op-filter-bar {
+    align-items: stretch
+  }
+
+  body[data-app="operations"] .op-filter-bar label {
+    min-width: 100%
+  }
+
+  body[data-app="operations"] .op-inline-form {
+    align-items: stretch
+  }
+
+  body[data-app="operations"] .op-inline-form>* {
+    flex: 1
+  }
+}

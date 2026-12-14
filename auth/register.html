@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Create a shipper account — LoadBoard</title>
+  <link rel="stylesheet" href="../css/reset.css">
+  <link rel="stylesheet" href="../css/variables.css">
+  <link rel="stylesheet" href="../css/typography.css">
+  <link rel="stylesheet" href="../css/global.css">
+  <link rel="stylesheet" href="../css/components.css">
+  <link rel="stylesheet" href="../css/auth.css">
+</head>
+
+<body class="auth-page">
+  <main class="auth-wrap"><a class="logo" href="../index.html">Load<span>Board</span></a>
+    <div class="auth-card">
+      <h1>Create a shipper account</h1>
+      <p class="auth-lead">Customer registration only. Staff, Operations, Management and Drivers use invitations.</p>
+      <div class="auth-alert" data-form-alert></div>
+      <form id="register-form" method="post" novalidate style="margin-top:20px">
+        <div class="field"><label for="reg-type">Customer type *</label><select id="reg-type" name="customerType">
+            <option value="Individual">Individual</option>
+            <option value="Business">Business</option>
+          </select></div>
+        <div class="field" style="margin-top:14px"><label for="reg-name">Full name *</label><input id="reg-name"
+            name="fullName" autocomplete="name" placeholder="Adaeze Okafor" required></div>
+        <div data-company-fields hidden>
+          <div class="field" style="margin-top:14px"><label for="reg-company">Company name *</label><input
+              id="reg-company" name="companyName" autocomplete="organization" placeholder="Demo Shipper Ltd"></div>
+        </div>
+        <div class="field" style="margin-top:14px"><label for="reg-email">Email *</label><input id="reg-email"
+            name="email" type="email" autocomplete="email" placeholder="you@example.ng" required></div>
+        <div class="field" style="margin-top:14px"><label for="reg-phone">Phone *</label><input id="reg-phone"
+            name="phone" type="tel" autocomplete="tel" placeholder="0803 000 0000" required>
+          <p class="field__hint">Nigerian format: 0803 000 0000 or +234 803 000 0000. International numbers also
+            accepted.</p>
+        </div>
+        <div class="field" style="margin-top:14px"><label for="reg-pw">Password *</label>
+          <div class="password-field"><input id="reg-pw" name="password" type="password" autocomplete="new-password"
+              required><button type="button" class="password-toggle" data-password-toggle="#reg-pw"
+              aria-label="Show password">Show</button></div>
+          <div class="strength">
+            <div class="strength__bar">
+              <div class="strength__fill" data-strength-fill></div>
+            </div>
+            <div class="strength__label"><span data-strength-label>Use 8+ characters with a mix of letters, numbers and
+                symbols.</span></div>
+            <ul class="strength__checks" data-strength-checks></ul>
+          </div>
+        </div>
+        <div class="field" style="margin-top:14px"><label for="reg-confirm">Confirm password *</label>
+          <div class="password-field"><input id="reg-confirm" name="confirmPassword" type="password"
+              autocomplete="new-password" required><button type="button" class="password-toggle"
+              data-password-toggle="#reg-confirm" aria-label="Show password">Show</button></div>
+        </div><label class="small" style="display:block;margin-top:14px"><input type="checkbox" name="terms" required> I
+          accept the <a class="link" href="../public/terms.html">Terms</a> and <a class="link"
+            href="../public/privacy.html">Privacy Policy</a></label><button class="btn btn--primary"
+          style="width:100%;margin-top:18px" type="submit">Create account</button>
+      </form>
+      <p class="small" style="margin-top:14px">Already have an account? <a class="link" href="login.html">Sign in</a>
+      </p>
+      <div class="invite-box"><strong>Staff / Driver?</strong><br><span class="muted">Do not register here. Ask your
+          admin for an invitation, then <a class="link" href="verify-account.html">accept it here</a>.</span></div>
+    </div>
+    <p class="small muted" style="margin-top:16px;text-align:center"><a href="../index.html">← Back to home</a> · <a
+        href="../public/contact.html">Contact support</a></p>
+    <details class="auth-demo" data-mock-note hidden>
+      <summary>Development mode — demo accounts (mock only, not production)</summary>
+      <p style="margin-top:8px">This frontend is in <strong>development mode</strong>. The backend is not connected yet,
+        so sign-in is simulated by the mock backend. In production, the backend validates credentials, sends real
+        emails/SMS, and sets an HttpOnly session cookie.</p>
+      <p style="margin-top:8px">Demo password for all accounts below: <code>Demo1234!</code> · Verification code:
+        <code>123456</code> · Reset token: <code>DEMO-RESET-1234</code> · Invite tokens: <code>INV-OPS-1234</code> /
+        <code>INV-DRV-1234</code> / <code>INV-MGMT-1234</code></p>
+      <p style="margin-top:8px">Demo accounts: Customer <code>adaeze@example.ng</code> · Operations
+        <code>ops@loadboard.ng</code> · Management <code>mgmt@loadboard.ng</code> · Driver
+        <code>musa@loadboard.ng</code> · Admin <code>admin@loadboard.ng</code></p>
+    </details>
+  </main>
+  <script type="module" src="../js/auth/register.js"></script>
+</body>
+
+</html>

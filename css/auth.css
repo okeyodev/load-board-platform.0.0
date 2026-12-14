@@ -1,0 +1,277 @@
+/* css/auth.css — Prompt 04: Authentication pages only. */
+.auth-page {
+  background: var(--color-surface-2);
+  min-height: 100vh
+}
+
+.auth-wrap {
+  max-width: 520px;
+  margin-inline: auto;
+  padding: 48px 16px 64px
+}
+
+.auth-card {
+  background: #fff;
+  border: 1px solid var(--color-border);
+  border-radius: 16px;
+  box-shadow: var(--shadow-md);
+  padding: 28px;
+  margin-top: 20px
+}
+
+.auth-card h1 {
+  font-size: 1.6rem;
+  margin-bottom: 6px
+}
+
+.auth-lead {
+  color: var(--color-text-muted);
+  font-size: .95rem
+}
+
+.auth-alert {
+  display: none;
+  border-radius: 10px;
+  padding: 12px 14px;
+  font-size: .9rem;
+  margin-top: 16px
+}
+
+.auth-alert.show {
+  display: block
+}
+
+.auth-alert--error {
+  background: #FEF2F2;
+  border: 1px solid #FECACA;
+  color: #991B1B
+}
+
+.auth-alert--success {
+  background: #ECFDF5;
+  border: 1px solid #A7F3D0;
+  color: #065F46
+}
+
+.auth-alert--info {
+  background: #EFF6FF;
+  border: 1px solid #BFDBFE;
+  color: #1E40AF
+}
+
+.auth-alert--warning {
+  background: #FFFBEB;
+  border: 1px solid #FDE68A;
+  color: #92400E
+}
+
+.auth-demo {
+  margin-top: 16px;
+  border: 1px dashed var(--color-border-strong);
+  border-radius: 10px;
+  padding: 12px 14px;
+  background: #FFFBEB;
+  font-size: .85rem;
+  color: #92400E
+}
+
+.auth-demo summary {
+  cursor: pointer;
+  font-weight: 700
+}
+
+.auth-demo code {
+  background: #fff;
+  border: 1px solid #FDE68A;
+  border-radius: 6px;
+  padding: 1px 6px;
+  font-size: .8rem
+}
+
+.field__hint {
+  font-size: .8rem;
+  color: var(--color-text-muted);
+  margin-top: 4px
+}
+
+.password-field {
+  position: relative
+}
+
+.password-field input {
+  padding-right: 52px
+}
+
+.password-toggle {
+  position: absolute;
+  right: 8px;
+  top: 50%;
+  transform: translateY(-50%);
+  border: 0;
+  background: transparent;
+  color: var(--color-blue);
+  font-size: .8rem;
+  font-weight: 700;
+  cursor: pointer;
+  padding: 6px
+}
+
+.password-toggle:focus-visible {
+  outline: 2px solid var(--color-blue);
+  outline-offset: 2px;
+  border-radius: 6px
+}
+
+.strength {
+  margin-top: 8px
+}
+
+.strength__bar {
+  height: 8px;
+  border-radius: 999px;
+  background: #E5E7EB;
+  overflow: hidden
+}
+
+.strength__fill {
+  height: 100%;
+  width: 0%;
+  border-radius: 999px;
+  background: #DC2626;
+  transition: width .25s ease, background .25s ease
+}
+
+.strength__label {
+  font-size: .8rem;
+  color: var(--color-text-muted);
+  margin-top: 6px;
+  display: flex;
+  justify-content: space-between;
+  gap: 8px
+}
+
+.strength__checks {
+  list-style: none;
+  margin: 10px 0 0;
+  padding: 0;
+  display: grid;
+  gap: 4px;
+  font-size: .82rem;
+  color: var(--color-text-muted)
+}
+
+.strength__checks li::before {
+  content: "○ ";
+  color: #9CA3AF
+}
+
+.strength__checks li.ok {
+  color: #065F46
+}
+
+.strength__checks li.ok::before {
+  content: "✓ "
+}
+
+.btn--loading {
+  position: relative;
+  pointer-events: none;
+  opacity: .75
+}
+
+.btn__spinner {
+  display: none
+}
+
+.btn--loading .btn__spinner {
+  display: inline-block;
+  width: 16px;
+  height: 16px;
+  border: 2px solid rgba(255, 255, 255, .4);
+  border-top-color: #fff;
+  border-radius: 50%;
+  animation: auth-spin .7s linear infinite;
+  vertical-align: -3px;
+  margin-right: 8px
+}
+
+@keyframes auth-spin {
+  to {
+    transform: rotate(360deg)
+  }
+}
+
+.auth-success {
+  text-align: center;
+  padding: 8px 4px
+}
+
+.auth-success__icon {
+  font-size: 2.2rem
+}
+
+.auth-links {
+  margin-top: 16px;
+  font-size: .9rem
+}
+
+.auth-links a {
+  color: var(--color-blue);
+  font-weight: 600
+}
+
+.auth-divider {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: var(--color-text-muted);
+  font-size: .82rem;
+  margin: 20px 0
+}
+
+.auth-divider::before,
+.auth-divider::after {
+  content: "";
+  flex: 1;
+  height: 1px;
+  background: var(--color-border)
+}
+
+.invite-box {
+  border: 1px solid var(--color-border);
+  border-radius: 12px;
+  padding: 14px;
+  background: var(--color-surface-2);
+  margin-top: 16px;
+  font-size: .9rem
+}
+
+.invite-box strong {
+  color: var(--color-navy)
+}
+
+.code-input {
+  letter-spacing: .35em;
+  text-align: center;
+  font-size: 1.25rem;
+  font-weight: 700
+}
+
+.resend-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  margin-top: 10px;
+  font-size: .85rem
+}
+
+@media(max-width:560px) {
+  .auth-wrap {
+    padding: 28px 12px 48px
+  }
+
+  .auth-card {
+    padding: 20px
+  }
+}

@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Job Details — LoadBoard</title>
+  <meta name="description" content="Shipment route, cargo and assignment actions.">
+  <meta name="theme-color" content="#10243a">
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="icon" href="./icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="./icon.svg">
+  <link rel="stylesheet" href="../css/reset.css">
+  <link rel="stylesheet" href="../css/variables.css">
+  <link rel="stylesheet" href="../css/typography.css">
+  <link rel="stylesheet" href="../css/global.css">
+  <link rel="stylesheet" href="../css/components.css">
+  <link rel="stylesheet" href="../css/driver.css">
+</head>
+
+<body data-app="driver" data-driver-page="job-details">
+  <div class="driver-shell">
+    <header class="driver-header" id="driver-header"><a class="logo" href="index.html">Load<span>Board</span></a><span
+        data-connection>Checking connection…</span></header>
+    <main class="driver-main">
+      <p class="driver-feedback" data-driver-feedback role="status" aria-live="polite" hidden></p>
+      <div data-driver-content>
+        <div class="driver-loading" role="status">Loading job details…</div>
+      </div>
+    </main>
+    <div id="driver-nav"></div>
+  </div>
+  <script type="module" src="../js/driver/home.js"></script>
+</body>
+
+</html>

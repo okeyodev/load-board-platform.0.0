@@ -1,0 +1,99 @@
+/* typography.css — Type scale. Headings 600-700, body 400-500, data tabular. */
+body {
+  font-family: var(--font-family);
+  font-size: var(--font-size-base);
+  color: var(--color-text);
+  background: var(--color-grey-bg)
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-weight: var(--font-weight-semibold);
+  line-height: var(--line-height-tight);
+  letter-spacing: -.01em;
+  color: var(--color-navy)
+}
+
+h1 {
+  font-size: var(--font-size-3xl)
+}
+
+h2 {
+  font-size: var(--font-size-2xl)
+}
+
+h3 {
+  font-size: var(--font-size-xl)
+}
+
+h4 {
+  font-size: var(--font-size-lg)
+}
+
+h5 {
+  font-size: var(--font-size-base)
+}
+
+h6 {
+  font-size: var(--font-size-sm)
+}
+
+p {
+  line-height: var(--line-height-base)
+}
+
+.lead {
+  font-size: var(--font-size-lg);
+  color: var(--color-text-muted);
+  line-height: var(--line-height-relaxed)
+}
+
+.small,
+.text-sm {
+  font-size: var(--font-size-sm)
+}
+
+.text-xs {
+  font-size: var(--font-size-xs)
+}
+
+.muted {
+  color: var(--color-text-muted)
+}
+
+.strong {
+  font-weight: var(--font-weight-semibold)
+}
+
+.data,
+.kpi-value,
+.amount {
+  font-variant-numeric: tabular-nums;
+  font-feature-settings: "tnum" 1;
+  letter-spacing: 0
+}
+
+.amount {
+  font-weight: var(--font-weight-semibold)
+}
+
+a.link {
+  color: var(--color-blue);
+  font-weight: var(--font-weight-medium)
+}
+
+a.link:hover {
+  text-decoration: underline
+}
+
+.eyebrow {
+  font-size: var(--font-size-xs);
+  font-weight: var(--font-weight-semibold);
+  letter-spacing: .08em;
+  text-transform: uppercase;
+  color: var(--color-blue)
+}

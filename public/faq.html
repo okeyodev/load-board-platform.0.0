@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FAQ — LoadBoard Logistics</title>
+  <meta name="description" content="Answers about quotes, bookings, tracking, payment and delivery.">
+  <link rel="stylesheet" href="../css/reset.css">
+  <link rel="stylesheet" href="../css/variables.css">
+  <link rel="stylesheet" href="../css/typography.css">
+  <link rel="stylesheet" href="../css/global.css">
+  <link rel="stylesheet" href="../css/components.css">
+  <link rel="stylesheet" href="../css/public.css">
+</head>
+
+<body data-app="public"><a class="skip-link" href="#main">Skip to content</a>
+  <header class="public-header" id="public-header">
+    <div class="public-header__inner"><button class="icon-btn public-header__menu-btn" data-menu-toggle
+        aria-expanded="false" aria-controls="public-mobile-menu" aria-label="Open menu">☰</button><a class="logo"
+        href="../index.html">Load<span>Board</span></a>
+      <nav class="public-nav" aria-label="Primary"><a href="../index.html">Home</a><a
+          href="services.html">Services</a><a href="how-it-works.html">How It Works</a><a href="track.html">Track
+          Shipment</a><a href="about.html">About Us</a><a href="faq.html">FAQ</a><a href="contact.html">Contact</a>
+      </nav>
+      <div class="public-header__actions"><a class="btn btn--ghost" href="../auth/login.html">Sign In</a><a
+          class="btn btn--primary" href="quote.html">Get a Quote</a></div>
+    </div>
+    <nav class="public-header__mobile-menu" id="public-mobile-menu" data-mobile-menu hidden aria-label="Mobile menu"><a
+        href="../index.html">Home</a><a href="services.html">Services</a><a href="how-it-works.html">How It Works</a><a
+        href="quote.html">Get a Quote</a><a href="track.html">Track Shipment</a><a href="about.html">About Us</a><a
+        href="faq.html">FAQ</a><a href="contact.html">Contact</a><a class="btn btn--secondary"
+        href="../auth/login.html">Sign In</a><a class="btn btn--primary" href="quote.html">Get a Quote</a></nav>
+  </header>
+  <main id="main" class="container">
+    <nav class="breadcrumb" style="margin-top:24px"><a href="../index.html">Home</a> / <span
+        aria-current="page">FAQ</span></nav>
+    <h1 style="margin-top:8px">Frequently Asked Questions</h1>
+    <p class="lead">Answers about quotes, bookings, tracking, payment and delivery.</p>
+    <div class="card" style="margin-top:16px">
+      <div class="field"><label for="faq-search">Search FAQ</label><input id="faq-search" type="search"
+          placeholder="e.g. How do I track…"></div>
+      <div class="row" style="margin-top:12px"><button class="btn btn--primary btn--sm" data-faq-cat-btn="all"
+          aria-selected="true">All</button><button class="btn btn--secondary btn--sm" data-faq-cat-btn="quotes"
+          aria-selected="false">Quotes</button><button class="btn btn--secondary btn--sm" data-faq-cat-btn="booking"
+          aria-selected="false">Booking</button><button class="btn btn--secondary btn--sm" data-faq-cat-btn="tracking"
+          aria-selected="false">Tracking</button><button class="btn btn--secondary btn--sm" data-faq-cat-btn="payment"
+          aria-selected="false">Payment</button></div>
+      <p class="small muted" style="margin-top:8px" data-faq-count></p>
+    </div>
+    <div style="margin-top:16px">
+      <details class="card" data-faq-item data-faq-cat="quotes" style="margin-bottom:12px">
+        <summary style="cursor:pointer;font-weight:600">Is the quote calculator price the final price?</summary>
+        <p class="muted" style="margin-top:8px">No. The calculator gives an indicative estimate when the configured
+          pricing service supports it. A confirmed quotation from Operations — with price, vehicle, ETA, terms and
+          payment conditions — is the final price.</p>
+      </details>
+      <details class="card" data-faq-item data-faq-cat="quotes" style="margin-bottom:12px">
+        <summary style="cursor:pointer;font-weight:600">How long is a quotation valid?</summary>
+        <p class="muted" style="margin-top:8px">Each quotation shows its expiry. If it expires, request a new one.
+          Prices can change with route, weight and vehicle availability.</p>
+      </details>
+      <details class="card" data-faq-item data-faq-cat="booking" style="margin-bottom:12px">
+        <summary style="cursor:pointer;font-weight:600">Do I need an account to book?</summary>
+        <p class="muted" style="margin-top:8px">Yes. Create a free shipper account to receive formal quotations, accept
+          them, pay, and track to delivery. Public quote is indicative only.</p>
+      </details>
+      <details class="card" data-faq-item data-faq-cat="booking" style="margin-bottom:12px">
+        <summary style="cursor:pointer;font-weight:600">Who carries my cargo — trucks, vans or bikes?</summary>
+        <p class="muted" style="margin-top:8px">LoadBoard’s own fleet of trucks, vans and bikes, with our own drivers
+          and riders. We are not a third-party carrier marketplace. Your booking is assigned to a LoadBoard truck, van
+          or bike and a driver/rider.</p>
+      </details>
+      <details class="card" data-faq-item data-faq-cat="booking" style="margin-bottom:12px">
+        <summary style="cursor:pointer;font-weight:600">Can I cancel a booking?</summary>
+        <p class="muted" style="margin-top:8px">Yes, subject to the Terms and the booking’s cancellation window. Cancel
+          from your account or contact Operations. Cancellation fees, if any, are shown before you confirm.</p>
+      </details>
+      <details class="card" data-faq-item data-faq-cat="tracking" style="margin-bottom:12px">
+        <summary style="cursor:pointer;font-weight:600">How do I track a shipment?</summary>
+        <p class="muted" style="margin-top:8px">Use the tracking reference sent after booking confirmation, on the Track
+          Shipment page. Tracking shows authorised public status only.</p>
+      </details>
+      <details class="card" data-faq-item data-faq-cat="tracking" style="margin-bottom:12px">
+        <summary style="cursor:pointer;font-weight:600">What if my shipment is delayed?</summary>
+        <p class="muted" style="margin-top:8px">Tracking shows the latest update and ETA. If a delay is recorded,
+          Operations will update the timeline. Contact support with your tracking reference for help.</p>
+      </details>
+      <details class="card" data-faq-item data-faq-cat="payment" style="margin-bottom:12px">
+        <summary style="cursor:pointer;font-weight:600">How do I pay?</summary>
+        <p class="muted" style="margin-top:8px">After accepting a quotation, pay from your account by card, transfer or
+          wallet where available. Payment is verified before dispatch. You receive an invoice and receipt.</p>
+      </details>
+      <details class="card" data-faq-item data-faq-cat="payment" style="margin-bottom:12px">
+        <summary style="cursor:pointer;font-weight:600">Do I get an invoice and receipt?</summary>
+        <p class="muted" style="margin-top:8px">Yes. Invoices, receipts and credit notes are available in your account
+          for every paid shipment.</p>
+      </details>
+      <details class="card" data-faq-item data-faq-cat="booking" style="margin-bottom:12px">
+        <summary style="cursor:pointer;font-weight:600">What happens at delivery?</summary>
+        <p class="muted" style="margin-top:8px">The receiver confirms identity, cargo condition is photographed, and the
+          receiver signs. That proof of delivery (POD) is available in your account.</p>
+      </details>
+    </div>
+    <div class="card" style="margin-top:16px">
+      <h2>Still need help?</h2>
+      <div class="row" style="margin-top:12px"><a class="btn btn--primary" href="contact.html">Contact us</a><a
+          class="btn btn--secondary" href="quote.html">Get a Quote</a></div>
+    </div>
+  </main>
+  <footer class="public-footer" id="public-footer">
+    <div class="public-footer__inner">
+      <div><a class="logo" style="color:#fff" href="../index.html">Load<span>Board</span></a>
+        <p class="small" style="margin-top:12px">Company-owned fleet of trucks, vans and bikes. Reliable, transparent
+          logistics across Nigeria.</p>
+        <p class="small" style="margin-top:12px">Lagos · Abuja · Port Harcourt · Kano · Onitsha</p>
+      </div>
+      <div>
+        <h4 style="color:#fff">Services</h4><a href="services.html">Full Truckload</a><a href="services.html">Part
+          Load</a><a href="services.html">Express Delivery</a><a href="services.html">Bike Delivery</a><a
+          href="quote.html">Get a Quote</a>
+      </div>
+      <div>
+        <h4 style="color:#fff">Company</h4><a href="about.html">About Us</a><a href="how-it-works.html">How It
+          Works</a><a href="faq.html">FAQ</a><a href="contact.html">Contact</a>
+      </div>
+      <div>
+        <h4 style="color:#fff">Support & Legal</h4><a href="track.html">Track Shipment</a><a
+          href="../auth/login.html">Sign In</a><a href="../auth/register.html">Create Account</a><a
+          href="terms.html">Terms and Conditions</a><a href="privacy.html">Privacy Policy</a>
+      </div>
+    </div>
+    <div class="container">
+      <div class="public-footer__bottom"><span>© 2026 LoadBoard Logistics. All rights reserved.</span><span>NGN ·
+          Nigeria · Trucks, vans & bikes</span></div>
+    </div>
+  </footer>
+  <script
+    type="module">import { loadComponents } from "../js/components/loader.js"; import { initAllComponents } from "../js/components/index.js"; await loadComponents([{ selector: "#public-header", url: "../components/public/header.html" }, { selector: "#public-footer", url: "../components/public/footer.html" }]); await initAllComponents(document);</script>
+  <script type="module" src="../js/public/faq.js"></script>
+  <script>
+    /* Public mobile menu — plain script, works even if modules / fetch fail. One delegated listener for the whole page. */
+    (function () { function closeMenu() { var m = document.querySelector('[data-mobile-menu]'); var b = document.querySelector('[data-menu-toggle]'); if (m) { m.classList.remove('open'); m.hidden = true; } if (b) { b.setAttribute('aria-expanded', 'false'); b.textContent = '\u2630'; b.setAttribute('aria-label', 'Open menu'); } } document.addEventListener('click', function (e) { var btn = e.target.closest('[data-menu-toggle]'); if (btn) { var menu = document.querySelector('[data-mobile-menu]'); if (!menu) return; var isOpen = menu.classList.contains('open'); if (isOpen) { closeMenu(); } else { menu.classList.add('open'); menu.hidden = false; btn.setAttribute('aria-expanded', 'true'); btn.textContent = '\u2715'; btn.setAttribute('aria-label', 'Close menu'); } return; } if (e.target.closest('[data-mobile-menu] a')) { closeMenu(); } }); document.addEventListener('keydown', function (e) { if (e.key === 'Escape') closeMenu(); }); window.addEventListener('resize', function () { if (window.innerWidth >= 1024) closeMenu(); }); })();
+  </script>
+</body>
+
+</html>

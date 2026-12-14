@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Access denied — LoadBoard</title>
+  <link rel="stylesheet" href="../css/reset.css">
+  <link rel="stylesheet" href="../css/variables.css">
+  <link rel="stylesheet" href="../css/typography.css">
+  <link rel="stylesheet" href="../css/global.css">
+  <link rel="stylesheet" href="../css/components.css">
+  <link rel="stylesheet" href="../css/auth.css">
+</head>
+
+<body class="auth-page">
+  <main class="auth-wrap"><a class="logo" href="../index.html">Load<span>Board</span></a>
+    <div class="auth-card">
+      <h1>Access denied</h1>
+      <p class="auth-lead">You are signed in, but this area is not for your role.</p>
+      <div class="auth-alert" data-form-alert></div>
+      <div style="margin-top:16px">
+        <p class="muted" data-denied-message>Your account does not have access to this area.</p>
+        <p class="small" data-denied-user style="margin-top:10px"></p>
+        <div class="row" style="margin-top:18px"><a class="btn btn--primary" data-my-dashboard href="login.html">Go to
+            my dashboard</a><a class="btn btn--secondary" href="login.html">Sign in as a different account</a></div>
+        <div class="row" style="margin-top:10px"><a class="btn btn--ghost" href="../index.html">Back to home</a><a
+            class="btn btn--ghost" href="#" data-sign-out>Sign out</a></div>
+        <div class="invite-box"><strong>Need access?</strong><br><span class="muted">Ask your admin to grant the role
+            for this area, or to send you a new invitation. Do not try to change your role in the browser — the backend
+            decides access.</span></div>
+      </div>
+    </div>
+    <p class="small muted" style="margin-top:16px;text-align:center"><a href="../index.html">← Back to home</a> · <a
+        href="../public/contact.html">Contact support</a></p>
+    <details class="auth-demo" data-mock-note hidden>
+      <summary>Development mode — demo accounts (mock only, not production)</summary>
+      <p style="margin-top:8px">This frontend is in <strong>development mode</strong>. The backend is not connected yet,
+        so sign-in is simulated by the mock backend. In production, the backend validates credentials, sends real
+        emails/SMS, and sets an HttpOnly session cookie.</p>
+      <p style="margin-top:8px">Demo password for all accounts below: <code>Demo1234!</code> · Verification code:
+        <code>123456</code> · Reset token: <code>DEMO-RESET-1234</code> · Invite tokens: <code>INV-OPS-1234</code> /
+        <code>INV-DRV-1234</code> / <code>INV-MGMT-1234</code></p>
+      <p style="margin-top:8px">Demo accounts: Customer <code>adaeze@example.ng</code> · Operations
+        <code>ops@loadboard.ng</code> · Management <code>mgmt@loadboard.ng</code> · Driver
+        <code>musa@loadboard.ng</code> · Admin <code>admin@loadboard.ng</code></p>
+    </details>
+  </main>
+  <script type="module" src="../js/auth/access-denied.js"></script>
+</body>
+
+</html>

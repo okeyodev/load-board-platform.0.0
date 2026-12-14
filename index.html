@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LoadBoard — Company-Owned Logistics & Freight Transportation in Nigeria</title>
+  <meta name="description"
+    content="Reliable, transparent logistics across Nigeria. Company-owned fleet, tracked shipments, clear pricing. Get an indicative quote or track a shipment.">
+  <link rel="stylesheet" href="css/reset.css">
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/typography.css">
+  <link rel="stylesheet" href="css/global.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/public.css">
+</head>
+
+<body data-app="public"><a class="skip-link" href="#main">Skip to content</a>
+  <header class="public-header" id="public-header">
+    <div class="public-header__inner"><button class="icon-btn public-header__menu-btn" data-menu-toggle
+        aria-expanded="false" aria-controls="public-mobile-menu" aria-label="Open menu">☰</button><a
+        class="logo public-header__brand" href="index.html"><svg class="brand-mark" viewBox="0 0 40 40"
+          aria-hidden="true">
+          <path class="nav-mark__ring" d="M20 3.5a16.5 16.5 0 1 0 0 33 16.5 16.5 0 0 0 0-33Z" />
+          <path class="nav-mark__route" d="M10 24h7l4-9 4 9h5" />
+          <circle class="nav-mark__dot" cx="10" cy="24" r="2" />
+          <circle class="nav-mark__dot nav-mark__dot--end" cx="30" cy="24" r="2" />
+        </svg><span class="brand-wordmark">Load<span>Board</span></span></a>
+      <nav class="public-nav" aria-label="Primary"><a href="index.html">Home</a><a
+          href="public/services.html">Services</a><a href="public/how-it-works.html">How It Works</a><a
+          href="public/track.html">Track Shipment</a><a href="public/about.html">About Us</a><a
+          href="public/faq.html">FAQ</a><a href="public/contact.html">Contact</a></nav>
+      <div class="public-header__actions"><a class="btn btn--ghost" href="auth/login.html">Sign In</a><a
+          class="btn btn--primary" href="public/quote.html">Get a Quote</a></div>
+    </div>
+    <nav class="public-header__mobile-menu" id="public-mobile-menu" data-mobile-menu hidden aria-label="Mobile menu"><a
+        href="index.html">Home</a><a href="public/services.html">Services</a><a href="public/how-it-works.html">How It
+        Works</a><a href="public/quote.html">Get a Quote</a><a href="public/track.html">Track Shipment</a><a
+        href="public/about.html">About Us</a><a href="public/faq.html">FAQ</a><a
+        href="public/contact.html">Contact</a><a class="btn btn--secondary" href="auth/login.html">Sign In</a><a
+        class="btn btn--primary" href="public/quote.html">Get a Quote</a></nav>
+  </header>
+  <main id="main" class="container">
+    <!-- DYNAMIC HERO — 3 slides, auto-rotates every 5s, dots + arrows, pauses on hover/focus -->
+    <section class="hero-slider" data-hero-slider aria-roledescription="carousel" aria-label="Featured shipments">
+      <div class="hero-slide" data-hero-slide><img src="assets/images/hero-truck.webp"
+          alt="LoadBoard box truck on Lagos highway">
+        <div class="hero-slide__content"><span class="hero-slide__badge">Full Truckload · Lagos → Abuja</span>
+          <h1>Reliable freight, tracked end to end.</h1>
+          <p>Request a quote, book transportation, track your shipment and download proof of delivery — with our own
+            trucks, vans and bikes.</p>
+          <div class="hero__actions"><a class="btn btn--primary btn--lg" href="public/quote.html">Get a Quote</a><a
+              class="btn btn--secondary btn--lg" href="public/track.html" style="background:#fff">Track Shipment</a>
+          </div>
+        </div>
+      </div>
+      <div class="hero-slide" data-hero-slide><img src="assets/images/hero-warehouse.webp"
+          alt="Workers loading cartons at LoadBoard warehouse">
+        <div class="hero-slide__content"><span class="hero-slide__badge">Warehouse · Loading & consolidation</span>
+          <h1>Your goods, handled with care.</h1>
+          <p>Sealed cartons, palletised FMCG, baled textiles and building materials — loaded, checked and photographed
+            before dispatch.</p>
+          <div class="hero__actions"><a class="btn btn--primary btn--lg" href="public/services.html">Explore
+              services</a><a class="btn btn--secondary btn--lg" href="public/quote.html" style="background:#fff">Get a
+              Quote</a></div>
+        </div>
+      </div>
+      <div class="hero-slide" data-hero-slide><img src="assets/images/hero-bike.webp"
+          alt="LoadBoard delivery bike rider in Lagos">
+        <div class="hero-slide__content"><span class="hero-slide__badge">Bike Delivery · Same-day intra-city</span>
+          <h1>Small parcel? Our bikes beat traffic.</h1>
+          <p>Company-owned delivery bikes for documents, parcels and urgent orders — GPS-tracked, helmeted, same-day in
+            Lagos, Abuja and Port Harcourt.</p>
+          <div class="hero__actions"><a class="btn btn--primary btn--lg"
+              href="public/quote.html?vehicleType=Delivery%20bike">Quote bike delivery</a><a
+              class="btn btn--secondary btn--lg" href="public/track.html" style="background:#fff">Track Shipment</a>
+          </div>
+        </div>
+      </div>
+      <div class="hero-controls"><button class="hero-nav-btn" data-hero-prev
+          aria-label="Previous slide">‹</button><button class="hero-nav-btn" data-hero-next
+          aria-label="Next slide">›</button>
+        <div class="hero-dots" role="tablist" aria-label="Hero slides"><button class="hero-dot is-active" data-hero-dot
+            aria-label="Slide 1"></button><button class="hero-dot" data-hero-dot aria-label="Slide 2"></button><button
+            class="hero-dot" data-hero-dot aria-label="Slide 3"></button></div>
+        <div class="hero-progress"><span data-hero-progress></span></div><span class="small"
+          style="color:#fff">Auto-rotates · Pauses on hover</span>
+      </div>
+    </section>
+    <!-- INSTANT QUOTE + TRACKING -->
+    <section class="section" style="padding-top:8px">
+      <div class="grid-2">
+        <div class="card">
+          <h2>Instant quote calculator</h2>
+          <p class="muted">Indicative estimate only. Trucks, vans and bikes. A confirmed quotation is issued by
+            Operations.</p>
+          <form id="home-quote-form" style="margin-top:16px">
+            <div class="grid-2">
+              <div class="field"><label for="hq-origin">Origin *</label><input id="hq-origin" name="origin" required
+                  placeholder="e.g. Lagos"></div>
+              <div class="field"><label for="hq-dest">Destination *</label><input id="hq-dest" name="destination"
+                  required placeholder="e.g. Abuja"></div>
+              <div class="field"><label for="hq-weight">Weight (kg) *</label><input id="hq-weight" name="weightKg"
+                  type="number" min="1" required placeholder="e.g. 2400"></div>
+              <div class="field"><label for="hq-cargo">Cargo type *</label><select id="hq-cargo" name="cargoType"
+                  class="input">
+                  <option>General cargo</option>
+                  <option>Electronics</option>
+                  <option>Building materials</option>
+                  <option>FMCG</option>
+                  <option>Textiles</option>
+                  <option>Machinery</option>
+                </select></div>
+            </div><button class="btn btn--primary" style="margin-top:16px;width:100%" type="submit">Calculate indicative
+              estimate →</button>
+            <p class="small muted" style="margin-top:8px">Continue to the full calculator for dimensions, vehicle type
+              (including bikes) and pickup date.</p>
+          </form>
+        </div>
+        <div class="card">
+          <h2>Track a shipment</h2>
+          <p class="muted">Enter your tracking reference for authorised public status.</p>
+          <form id="home-track-form" style="margin-top:16px">
+            <div class="field"><label for="ht-ref">Tracking reference *</label><input id="ht-ref" name="reference"
+                required placeholder="e.g. TRK-2026-00001"></div><button class="btn btn--primary"
+              style="margin-top:12px;width:100%" type="submit">Track shipment</button>
+          </form>
+          <p class="small muted" style="margin-top:12px" data-mock-only hidden>Try a demo reference:
+            <button class="link" type="button" data-tracking-demo="TRK-2026-00001">TRK-2026-00001</button> ·
+            <button class="link" type="button" data-tracking-demo="TRK-2026-00003">TRK-2026-00003</button>
+          </p>
+          <div class="alert alert--info" style="margin-top:16px">Tracking shows authorised public status only. No
+            private customer or driver information is exposed.</div>
+        </div>
+      </div>
+    </section>
+    <!-- SERVICES WITH IMAGES + REMOVE IMAGE -->
+    <section class="section">
+      <div class="row row--between">
+        <div>
+          <h2>Services built for Nigerian freight</h2>
+          <p class="section__lead" style="margin-bottom:0">One fleet — trucks, vans and bikes — one platform, clear
+            pricing.</p>
+        </div><a class="btn btn--outline" href="public/services.html">All services</a>
+      </div>
+      <div class="service-grid" style="margin-top:16px">
+        <article class="card service-card" style="padding:0;overflow:hidden"><img class="service-card__img"
+            src="assets/images/service-full.webp" alt="Full truckload — box truck">
+          <div style="padding:16px">
+            <h3>Full Truckload</h3>
+            <p class="muted">Dedicated truck for a single shipment. Best for 5,000 kg and above.</p><a
+              class="btn btn--ghost" style="margin-top:12px;padding-left:0" href="public/services.html">Learn more →</a>
+          </div>
+        </article>
+        <article class="card service-card" style="padding:0;overflow:hidden"><img class="service-card__img"
+            src="assets/images/service-partload.webp" alt="Part load — van being loaded">
+          <div style="padding:16px">
+            <h3>Part Load</h3>
+            <p class="muted">Shared van capacity for smaller consignments. Pay for the space you use.</p><a
+              class="btn btn--ghost" style="margin-top:12px;padding-left:0" href="public/services.html">Learn more →</a>
+          </div>
+        </article>
+        <article class="card service-card" style="padding:0;overflow:hidden"><img class="service-card__img"
+            src="assets/images/service-express.webp" alt="Express delivery — courier handing parcel">
+          <div style="padding:16px">
+            <h3>Express Delivery</h3>
+            <p class="muted">Time-critical pickup and delivery with priority dispatch — by van or bike.</p><a
+              class="btn btn--ghost" style="margin-top:12px;padding-left:0" href="public/services.html">Learn more →</a>
+          </div>
+        </article>
+        <article class="card service-card" style="padding:0;overflow:hidden"><img class="service-card__img"
+            src="assets/images/fleet-bike.webp" alt="Bike delivery — company-owned bike">
+          <div style="padding:16px">
+            <h3>Bike Delivery</h3>
+            <p class="muted">Company-owned bikes for documents, parcels and urgent intra-city orders.</p><a
+              class="btn btn--ghost" style="margin-top:12px;padding-left:0" href="public/services.html">Learn more →</a>
+          </div>
+        </article>
+      </div>
+    </section>
+    <!-- GOODS SENT — IMAGES, MORE OPENS CARD + TABLE -->
+    <section class="section" data-mock-only hidden>
+      <div class="row row--between">
+        <div>
+          <h2>Goods we send</h2>
+          <p class="section__lead" style="margin-bottom:0">Photos of real shipment types. Click More on any item to see
+            its card and table detail.</p>
+        </div>
+        <div class="view-toggle" role="group" aria-label="Goods view"><button class="is-active"
+            data-goods-view="cards">Cards</button><button data-goods-view="table">Table</button></div>
+      </div>
+      <div class="goods-grid" data-goods-cards style="margin-top:16px"></div>
+      <div class="table-wrap hidden" data-goods-table-wrap style="margin-top:16px">
+        <table class="data">
+          <thead>
+            <tr>
+              <th>Photo</th>
+              <th>Goods</th>
+              <th>Route</th>
+              <th>Weight</th>
+              <th>Vehicle</th>
+              <th>Status</th>
+              <th></th>
+            </tr>
+          </thead>
+          <tbody data-goods-table-body></tbody>
+        </table>
+      </div>
+      <p class="small muted" style="margin-top:8px">Development data for demonstration.</p>
+    </section>
+    <!-- FLEET SHOWCASE WITH BIKES -->
+    <section class="section" data-mock-only hidden>
+      <h2>Fleet showcase</h2>
+      <p class="section__lead">Company-owned trucks, vans and bikes. No third-party carriers.</p>
+      <div class="goods-grid" data-fleet></div>
+      <p class="small muted" style="margin-top:12px" data-dev-note></p>
+    </section>
+    <!-- RECENT ACTIVITY -->
+    <section class="section" data-mock-only hidden>
+      <div class="row row--between">
+        <div>
+          <h2>Recent shipment activity</h2>
+          <p class="section__lead" style="margin-bottom:0">Authorised public status. Development data for demonstration.
+          </p>
+        </div><a class="btn btn--outline" href="public/track.html">Track yours</a>
+      </div>
+      <div class="table-wrap" style="margin-top:16px">
+        <table class="data">
+          <thead>
+            <tr>
+              <th>Tracking</th>
+              <th>Route</th>
+              <th>Cargo</th>
+              <th>Status</th>
+              <th>Updated</th>
+            </tr>
+          </thead>
+          <tbody data-public-activity></tbody>
+        </table>
+      </div>
+    </section>
+    <!-- TRUST -->
+    <section class="section">
+      <h2>Why shippers trust LoadBoard</h2>
+      <div class="grid-4" style="margin-top:16px">
+        <div class="kpi-card">
+          <p class="kpi-card__label">Company-owned fleet</p>
+          <p class="kpi-card__value">100%</p>
+          <p class="kpi-card__trend">Trucks, vans + bikes</p>
+        </div>
+        <div class="kpi-card">
+          <p class="kpi-card__label">Tracked shipments</p>
+          <p class="kpi-card__value">GPS</p>
+          <p class="kpi-card__trend">Pickup to POD</p>
+        </div>
+        <div class="kpi-card">
+          <p class="kpi-card__label">Proof of delivery</p>
+          <p class="kpi-card__value">Every trip</p>
+          <p class="kpi-card__trend">Photos + signature</p>
+        </div>
+        <div class="kpi-card">
+          <p class="kpi-card__label">Clear pricing</p>
+          <p class="kpi-card__value">NGN</p>
+          <p class="kpi-card__trend">Quoted before booking</p>
+        </div>
+      </div>
+      <div class="card" style="margin-top:16px">
+        <h3>How we work</h3>
+        <div class="stepper" style="margin-top:16px">
+          <div class="stepper__step stepper__step--done">Request quote</div>
+          <div class="stepper__step stepper__step--done">Compare quotations</div>
+          <div class="stepper__step stepper__step--active">Confirm booking</div>
+          <div class="stepper__step">Track to delivery</div>
+        </div><a class="btn btn--primary" style="margin-top:20px" href="public/how-it-works.html">See how it works</a>
+      </div>
+    </section>
+    <!-- TESTIMONIALS -->
+    <section class="section" data-mock-only hidden>
+      <h2>What shippers say</h2>
+      <p class="section__lead">Development testimonials for demonstration.</p>
+      <div class="grid-3" data-testimonials></div>
+    </section>
+    <!-- CONTACT CTA -->
+    <section class="section">
+      <div class="card" style="background:var(--color-navy);color:#fff">
+        <h2 style="color:#fff">Need a shipment moved this week?</h2>
+        <p style="color:#D7E0EA">Get an indicative estimate in minutes, or talk to Operations for a full quotation —
+          truck, van or bike.</p>
+        <div class="row" style="margin-top:16px"><a class="btn btn--primary" href="public/quote.html">Get a Quote</a><a
+            class="btn btn--secondary" href="public/contact.html">Contact Operations</a><a class="btn btn--ghost"
+            href="public/faq.html" style="color:#fff">Read FAQ</a></div>
+      </div>
+    </section>
+  </main>
+  <!-- Goods More modal: shows card + table for the clicked goods -->
+  <div class="modal-backdrop" id="goods-modal" role="dialog" aria-modal="true" aria-label="Goods detail"
+    aria-hidden="true">
+    <div class="modal" style="max-width:720px">
+      <div class="row row--between">
+        <h3>Goods detail</h3><button class="icon-btn" data-modal-close aria-label="Close">✕</button>
+      </div>
+      <div data-goods-modal-body style="margin-top:12px"></div>
+    </div>
+  </div>
+
+  <footer class="public-footer" id="public-footer">
+    <div class="public-footer__inner">
+      <div><a class="logo" style="color:#fff" href="index.html">Load<span>Board</span></a>
+        <p class="small" style="margin-top:12px">Company-owned fleet of trucks, vans and bikes. Reliable, transparent
+          logistics across Nigeria.</p>
+        <p class="small" style="margin-top:12px">Lagos · Abuja · Port Harcourt · Kano · Onitsha</p>
+      </div>
+      <div>
+        <h4 style="color:#fff">Services</h4><a href="public/services.html">Full Truckload</a><a
+          href="public/services.html">Part Load</a><a href="public/services.html">Express Delivery</a><a
+          href="public/services.html">Bike Delivery</a><a href="public/quote.html">Get a Quote</a>
+      </div>
+      <div>
+        <h4 style="color:#fff">Company</h4><a href="public/about.html">About Us</a><a
+          href="public/how-it-works.html">How It Works</a><a href="public/faq.html">FAQ</a><a
+          href="public/contact.html">Contact</a>
+      </div>
+      <div>
+        <h4 style="color:#fff">Support & Legal</h4><a href="public/track.html">Track Shipment</a><a
+          href="auth/login.html">Sign In</a><a href="auth/register.html">Create Account</a><a
+          href="public/terms.html">Terms and Conditions</a><a href="public/privacy.html">Privacy Policy</a>
+      </div>
+    </div>
+    <div class="container">
+      <div class="public-footer__bottom"><span>© 2026 LoadBoard Logistics. All rights reserved.</span><span>NGN ·
+          Nigeria · Trucks, vans & bikes</span></div>
+    </div>
+  </footer>
+  <script type="module" src="./js/public/bootstrap.js"></script>
+  <script type="module" src="./js/public/home.js"></script>
+</body>
+
+</html>

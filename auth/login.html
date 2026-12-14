@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sign in — LoadBoard</title>
+  <link rel="stylesheet" href="../css/reset.css">
+  <link rel="stylesheet" href="../css/variables.css">
+  <link rel="stylesheet" href="../css/typography.css">
+  <link rel="stylesheet" href="../css/global.css">
+  <link rel="stylesheet" href="../css/components.css">
+  <link rel="stylesheet" href="../css/auth.css">
+</head>
+
+<body class="auth-page">
+  <main class="auth-wrap"><a class="logo" href="../index.html">Load<span>Board</span></a>
+    <div class="auth-card">
+      <h1>Sign in</h1>
+      <p class="auth-lead">Sign in to your LoadBoard dashboard. Your role decides which dashboard you see.</p>
+      <div class="auth-alert" data-form-alert></div>
+      <form id="login-form" method="post" novalidate style="margin-top:20px">
+        <div class="field"><label for="login-id">Email or phone *</label><input id="login-id" name="identifier"
+            autocomplete="username" placeholder="adaeze@example.ng or 0803 000 0000" required></div>
+        <div class="field" style="margin-top:14px"><label for="login-pw">Password *</label>
+          <div class="password-field"><input id="login-pw" name="password" type="password"
+              autocomplete="current-password" required><button type="button" class="password-toggle"
+              data-password-toggle="#login-pw" aria-label="Show password">Show</button></div>
+        </div>
+        <div class="row" style="justify-content:space-between;margin-top:14px"><label class="small"><input
+              type="checkbox" name="remember"> Remember me <span class="muted">(backend session)</span></label><a
+            class="link small" href="forgot-password.html">Forgot password?</a></div><button class="btn btn--primary"
+          style="width:100%;margin-top:18px" type="submit">Sign in</button>
+      </form>
+      <div class="auth-divider">or</div>
+      <p class="small">New shipper? <a class="link" href="register.html">Create a customer account</a></p>
+      <div class="invite-box"><strong>Staff, Operations, Management & Drivers</strong><br><span class="muted">You cannot
+          self-register for those roles. Use the invitation link sent by your admin, or <a class="link"
+            href="verify-account.html">accept an invitation</a> with your invite token.</span></div>
+      <div data-mock-tools hidden></div>
+    </div>
+    <p class="small muted" style="margin-top:16px;text-align:center"><a href="../index.html">← Back to home</a> · <a
+        href="../public/contact.html">Contact support</a></p>
+  </main>
+  <script type="module" src="../js/auth/login.js"></script>
+</body>
+
+</html>

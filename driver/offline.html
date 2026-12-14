@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#10243a">
+  <title>You're offline — LoadBoard Driver</title>
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="stylesheet" href="../css/reset.css">
+  <link rel="stylesheet" href="../css/variables.css">
+  <link rel="stylesheet" href="../css/typography.css">
+  <link rel="stylesheet" href="../css/global.css">
+  <link rel="stylesheet" href="../css/driver.css">
+</head>
+
+<body data-app="driver">
+  <div class="driver-shell">
+    <header class="driver-header"><a class="logo" href="./index.html">Load<span>Board</span></a><span
+        data-offline-state>Offline</span></header>
+    <main class="driver-main">
+      <section class="driver-empty driver-empty--error">
+        <p class="driver-eyebrow">CONNECTION NEEDED</p>
+        <h1>You’re offline</h1>
+        <p>Reconnect to securely load your assigned shipment details. Updates already queued from an open driver screen
+          will retry when the app is online.</p><a class="btn btn--primary driver-full-button" href="./index.html">Try
+          again</a>
+      </section>
+    </main>
+  </div>
+</body>
+
+</html>
